@@ -1,0 +1,49 @@
+# Essence Compta — état du chantier
+
+## Étape 1 — terminée
+
+### Socle technique
+- `css/style.css` — design system complet (20 sections, responsive, impression)
+- `js/app.js` — navigation mobile, moteur de calculateurs, filtre glossaire, sommaire auto
+- `robots.txt`, `sitemap.xml`, `manifest.json`, `_headers`
+
+### Pages livrées (11)
+| Page | Rôle |
+|---|---|
+| `index.html` | Accueil |
+| `gestion-financiere/index.html` | Index rubrique |
+| `comprendre-la-comptabilite/index.html` | Index rubrique |
+| `comptabilite/index.html` | Index PCG, 7 classes |
+| `outils/index.html` | Index calculateurs |
+| `glossaire/index.html` | 64 définitions, filtre actif |
+| `comptabilite/401-fournisseurs.html` | **Gabarit fiche PCG** |
+| `gestion-financiere/besoin-en-fonds-de-roulement.html` | **Gabarit fiche gestion** |
+| `comprendre-la-comptabilite/plan-comptable-general.html` | **Gabarit article** |
+| `outils/calculateur-tva.html` | **Gabarit calculateur** |
+| `glossaire/amortissement.html` | **Gabarit définition** |
+
+### Calculateurs opérationnels dans app.js
+`tva`, `bfr`, `seuilRentabilite`, `caf`, `amortissementLineaire`, `emprunt`, `marge`, `fondsRoulement`
+
+Un calculateur se branche par `data-calculateur="nom"` + `data-champ="cle"` + `<div data-resultat>`.
+Aucun JS à écrire dans la page.
+
+## Contrainte HTML statique
+Header et footer sont **strictement identiques** dans les 11 fichiers (vérifié).
+Une modification de menu = chercher/remplacer sur `<ul class="nav-liste">…</ul>`.
+Attention : la page active porte `aria-current="page"` — l'exclure du remplacement.
+
+## À faire — 92 pages liées mais non créées
+- Gestion financière : 23 fiches
+- Comprendre la comptabilité : 18 articles
+- Comptabilité : ~60 fiches de compte PCG
+- Outils : 19 calculateurs
+- Glossaire : ~250 définitions supplémentaires
+- Pages de service : à-propos, mentions légales, confidentialité, contact
+
+Le `sitemap.xml` est à compléter à chaque ajout.
+
+## AdSense
+Emplacements en place (`.pub` / `.pub-emplacement`).
+À l'activation : remplacer le `<div class="pub-emplacement">` par le bloc `<ins>` fourni par Google
+et ajouter le script AdSense avant `</head>`.

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outils et calculateurs comptables et financiers | Essence Compta</title>
+<meta name="description" content="Calculateurs de TVA, de seuil de rentabilité, de besoin en fonds de roulement, d’amortissement et d’emprunt, avec le détail des étapes de calcul.">
+<link rel="canonical" href="https://essence-compta.fr/outils/">
+<meta name="theme-color" content="#217346">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Essence Compta">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Outils et calculateurs comptables et financiers | Essence Compta">
+<meta property="og:description" content="Calculateurs de TVA, de seuil de rentabilité, de besoin en fonds de roulement, d’amortissement et d’emprunt, avec le détail des étapes de calcul.">
+<meta property="og:url" content="https://essence-compta.fr/outils/">
+<meta name="twitter:card" content="summary">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/images/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://essence-compta.fr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Outils"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="lien-evitement" href="#contenu">Aller au contenu principal</a>
+
+<div class="bandeau-service">
+  <div class="conteneur">
+    <span>Documentation comptable, fiscale et financière</span>
+    <span class="date-maj">Mise à jour du 24 juillet 2026</span>
+  </div>
+</div>
+
+<header class="entete">
+  <div class="conteneur">
+    <a class="logo" href="/">
+      <span class="logo-marque">Essence Compta</span>
+      <span class="logo-accroche">Comptabilité<br>et gestion d’entreprise</span>
+    </a>
+    <form class="recherche-entete" role="search" data-recherche action="/">
+      <label class="invisible" for="recherche-site">Rechercher sur le site</label>
+      <input type="search" id="recherche-site" name="q" placeholder="Rechercher un compte, une notion, un calcul">
+      <button type="submit">Rechercher</button>
+    </form>
+  </div>
+</header>
+
+<nav class="nav-principale" aria-label="Navigation principale">
+  <button class="bouton-menu" type="button" data-menu-bouton aria-controls="menu-principal">Rubriques</button>
+  <div class="conteneur">
+    <ul class="nav-liste" id="menu-principal" data-menu-liste>
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/gestion-financiere/">Gestion financière</a></li>
+      <li><a href="/comprendre-la-comptabilite/">Comprendre la comptabilité</a></li>
+      <li><a href="/comptabilite/">Comptabilité</a></li>
+      <li><a href="/outils/" aria-current="page">Outils</a></li>
+      <li><a href="/glossaire/">Glossaire</a></li>
+    </ul>
+  </div>
+</nav>
+
+<nav class="fil-ariane" aria-label="Fil d'Ariane">
+  <div class="conteneur">
+    <ol>
+      <li><a href="/">Accueil</a></li>
+      <li aria-current="page">Outils</li>
+    </ol>
+  </div>
+</nav>
+
+<div class="page">
+  <div class="grille-principale">
+
+    <main class="colonne-principale" id="contenu">
+
+      <div class="article-entete">
+        <p class="surtitre">Rubrique</p>
+        <h1>Outils de calcul</h1>
+        <p class="chapeau">Les calculateurs affichent le détail des étapes intermédiaires, et non le seul résultat final. La formule employée, ses hypothèses et ses limites sont explicitées sous chaque outil : un calcul dont on ignore la construction ne peut pas être contrôlé.</p>
+      </div>
+
+      <div class="corps">
+        <p>Tous les calculs sont effectués dans le navigateur. Aucune donnée saisie n’est transmise ni conservée.</p>
+      </div>
+
+      <div class="pub">
+        <p class="pub-etiquette">Publicité</p>
+        <div class="pub-emplacement"></div>
+      </div>
+
+      <div class="bloc">
+        <h2 class="bloc-titre" id="fiscalite">Taxe sur la valeur ajoutée</h2>
+        <ul class="liste-articles">
+          <li>
+            <a class="titre" href="/outils/calculateur-tva.html">Calculateur de TVA — HT vers TTC et TTC vers HT</a>
+            <p class="resume">Conversion dans les deux sens aux quatre taux applicables en France métropolitaine, avec affichage du montant de taxe.</p>
+          </li>
+          <li>
+            <a class="titre" href="/outils/calculateur-ht-ttc.html">Convertisseur HT vers TTC</a>
+            <p class="resume">Calcul du prix de vente toutes taxes comprises à partir du prix hors taxes.</p>
+          </li>
+          <li>
+            <a class="titre" href="/outils/calculateur-ttc-ht.html">Convertisseur TTC vers HT</a>
+            <p class="resume">Détermination de la base hors taxes à partir d’un montant toutes taxes comprises.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="bloc">
+        <h2 class="bloc-titre" id="paie">Rémunérations et charges sociales</h2>
+        <ul class="liste-articles">
+          <li>
+            <a class="titre" href="/outils/calculateur-brut-net.html">Salaire brut vers net</a>
+            <p class="resume">Estimation du salaire net à partir du brut, selon le statut cadre ou non-cadre.</p>
+          </li>
+          <li>
+            <a class="titre" href="/outils/calculateur-net-apres-impot.html">Salaire net après impôt</a>
+            <p class="resume">Application du prélèvement à la source au salaire net imposable.</p>
+          </li>
+          <li>
+            <a class="titre" href="/outils/calculateur-cout-employeur.html">Coût employeur</a>
+            <p class="resume">Coût total d’un salarié pour l’entreprise, charges patronales comprises.</p>
+          </li>
+          <li>
+            <a class="titre" href="/outils/calculateur-charges-micro-entreprise.html">Charges de micro-entreprise</a>
+            <p class="resume">Cotisations sociales et versement libératoire selon la nature de l’activité.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pub">
+        <p class="pub-etiquette">Publicité</p>
+        <div class="pub-emplacement"></div>
+      </div>
+
+      <div class="bloc">
+        <h2 class="bloc-titre" id="gestion">Gestion et rentabilité</h2>
+        <ul class="liste-articles">
+          <li>
+            <a class="titre" href="/outils/calculateur-seuil-de-rentabilite.html">Seuil de rentabilité et point mort</a>
+            <p class="resume">Chiffre d’affaires critique, taux de marge sur coûts variables, point mort exprimé en jours et marge de sécurité.</p>
+          </li>
+          <li>
+            <a class="titre" href="/outils/calculateur-marge-commerciale.html">Marge commerciale</a>
+            <p class="resume">Marge, taux de marque, taux de marge et coefficient multiplicateur à partir des ventes et du coût d’achat.</p>
+          </li>
+          <li>
+            <a class="titre" href="/outils/calculateur-marge-brute.html">Marge brute</a>
+            <p class="resume">Calcul applicable aux activités de production, intégrant la variation de stock.</p>
+          </li>
+          <li>
+            <a class="titre" href="/outils/calculateur-marge-nette.html">Marge nette</a>
+            <p class="resume">Rapport du résultat net au chiffre d’affaires.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="bloc">
+        <h2 class="bloc-titre" id="structure">Équilibre financier</h2>
+        <ul class="liste-articles">
+          <li>
+            <a class="titre" href="/outils/calculateur-bfr.html">Besoin en fonds de roulement</a>
+            <p class="resume">Calcul à partir des stocks, des créances et des dettes d’exploitation, avec expression en jours de chiffre d’affaires.</p>
+          </li>
+          <li>
+            <a class="titre" href="/outils/calculateur-fonds-de-roulement.html">Fonds de roulement et trésorerie nette</a>
+            <p class="resume">Fonds de roulement net global à partir du bilan fonctionnel, puis trésorerie nette par différence avec le besoin.</p>
+          </li>
+          <li>
+            <a class="titre" href="/outils/calculateur-caf.html">Capacité d’autofinancement</a>
+            <p class="resume">Méthode additive à partir du résultat net, avec retraitement des dotations, reprises et opérations de cession.</p>
+          </li>
+          <li>
+            <a class="titre" href="/outils/calculateur-liquidite.html">Ratios de liquidité</a>
+            <p class="resume">Liquidité générale, réduite et immédiate.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="bloc">
+        <h2 class="bloc-titre" id="investissement">Investissement et financement</h2>
+        <ul class="liste-articles">
+          <li>
+            <a class="titre" href="/outils/calculateur-amortissement-lineaire.html">Amortissement linéaire</a>
+            <p class="resume">Annuité, taux et première annuité avec prorata temporis à compter de la mise en service.</p>
+          </li>
+          <li>
+            <a class="titre" href="/outils/calculateur-amortissement-degressif.html">Amortissement dégressif</a>
+            <p class="resume">Application du coefficient légal et basculement vers le mode linéaire.</p>
+          </li>
+          <li>
+            <a class="titre" href="/outils/calculateur-emprunt.html">Mensualité d’emprunt</a>
+            <p class="resume">Échéance constante, coût total du crédit et montant des intérêts.</p>
+          </li>
+          <li>
+            <a class="titre" href="/outils/calculateur-echeancier.html">Tableau d’amortissement d’emprunt</a>
+            <p class="resume">Décomposition période par période entre capital remboursé et intérêts.</p>
+          </li>
+        </ul>
+      </div>
+
+    </main>
+
+    <aside class="colonne-laterale">
+
+      <div class="bloc-lateral">
+        <h2 class="bloc-lateral-titre">Familles d’outils</h2>
+        <ul>
+          <li><a href="#fiscalite">Taxe sur la valeur ajoutée</a></li>
+          <li><a href="#paie">Rémunérations et charges</a></li>
+          <li><a href="#gestion">Gestion et rentabilité</a></li>
+          <li><a href="#structure">Équilibre financier</a></li>
+          <li><a href="#investissement">Investissement et financement</a></li>
+        </ul>
+      </div>
+
+      <div class="pub pub-laterale">
+        <p class="pub-etiquette">Publicité</p>
+        <div class="pub-emplacement"></div>
+      </div>
+
+      <div class="bloc-lateral">
+        <h2 class="bloc-lateral-titre">Les plus utilisés</h2>
+        <ol class="classement">
+          <li><a href="/outils/calculateur-tva.html">Calculateur de TVA</a></li>
+          <li><a href="/outils/calculateur-brut-net.html">Salaire brut vers net</a></li>
+          <li><a href="/outils/calculateur-seuil-de-rentabilite.html">Seuil de rentabilité</a></li>
+          <li><a href="/outils/calculateur-emprunt.html">Mensualité d’emprunt</a></li>
+          <li><a href="/outils/calculateur-bfr.html">Besoin en fonds de roulement</a></li>
+        </ol>
+      </div>
+
+      <div class="bloc-lateral">
+        <h2 class="bloc-lateral-titre">Confidentialité</h2>
+        <p>Les calculs sont exécutés localement, dans le navigateur. Les valeurs saisies ne quittent pas le poste de travail et ne sont pas enregistrées.</p>
+      </div>
+
+    </aside>
+
+  </div>
+</div>
+
+<footer class="pied">
+  <div class="conteneur">
+    <div class="pied-grille">
+
+      <div>
+        <h2>Essence Compta</h2>
+        <p>Documentation consacrée à la comptabilité générale, à la gestion financière et à la fiscalité des entreprises.</p>
+        <p>Les fiches s’appuient sur le plan comptable général et sur les textes fiscaux en vigueur à leur date de rédaction.</p>
+      </div>
+
+      <div>
+        <h2>Rubriques</h2>
+        <ul>
+          <li><a href="/gestion-financiere/">Gestion financière</a></li>
+          <li><a href="/comprendre-la-comptabilite/">Comprendre la comptabilité</a></li>
+          <li><a href="/comptabilite/">Comptabilité</a></li>
+          <li><a href="/outils/">Outils</a></li>
+          <li><a href="/glossaire/">Glossaire</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Consultés fréquemment</h2>
+        <ul>
+          <li><a href="/outils/calculateur-tva.html">Calculateur de TVA</a></li>
+          <li><a href="/comptabilite/401-fournisseurs.html">Compte 401 — Fournisseurs</a></li>
+          <li><a href="/comptabilite/411-clients.html">Compte 411 — Clients</a></li>
+          <li><a href="/gestion-financiere/besoin-en-fonds-de-roulement.html">Besoin en fonds de roulement</a></li>
+          <li><a href="/comprendre-la-comptabilite/plan-comptable-general.html">Plan comptable général</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Le site</h2>
+        <ul>
+          <li><a href="/a-propos.html">La démarche éditoriale</a></li>
+          <li><a href="/mentions-legales.html">Mentions légales</a></li>
+          <li><a href="/politique-de-confidentialite.html">Politique de confidentialité</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/sitemap.xml">Plan du site</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="pied-bas">
+      <span>© 2026 Essence Compta. Tous droits réservés.</span>
+      <ul>
+        <li><a href="/mentions-legales.html">Mentions légales</a></li>
+        <li><a href="/politique-de-confidentialite.html">Confidentialité</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/app.js"></script>
+</body>
+</html>

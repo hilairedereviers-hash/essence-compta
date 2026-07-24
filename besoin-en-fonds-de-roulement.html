@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compte 401 — Fournisseurs : écritures, cas particuliers et erreurs | Essence Compta</title>
+<meta name="description" content="Le compte 401 enregistre les dettes nées des achats liés au cycle d’exploitation. Conditions d’emploi, écritures types, factures non parvenues et comptes associés.">
+<link rel="canonical" href="https://essence-compta.fr/comptabilite/401-fournisseurs.html">
+<meta name="theme-color" content="#217346">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Essence Compta">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Compte 401 — Fournisseurs : écritures, cas particuliers et erreurs | Essence Compta">
+<meta property="og:description" content="Le compte 401 enregistre les dettes nées des achats liés au cycle d’exploitation. Conditions d’emploi, écritures types, factures non parvenues et comptes associés.">
+<meta property="og:url" content="https://essence-compta.fr/comptabilite/401-fournisseurs.html">
+<meta name="twitter:card" content="summary">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/images/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Compte 401 — Fournisseurs : fonctionnement, écritures et cas particuliers",
+      "description": "Le compte 401 enregistre les dettes nées des achats de biens et de services liés au cycle d'exploitation. Conditions d'emploi, écritures types et erreurs fréquentes.",
+      "inLanguage": "fr-FR",
+      "datePublished": "2026-05-12",
+      "dateModified": "2026-07-22",
+      "author": { "@type": "Organization", "name": "Essence Compta" },
+      "publisher": { "@type": "Organization", "name": "Essence Compta" },
+      "mainEntityOfPage": "https://essence-compta.fr/comptabilite/401-fournisseurs.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://essence-compta.fr/" },
+        { "@type": "ListItem", "position": 2, "name": "Comptabilit\u00e9", "item": "https://essence-compta.fr/comptabilite/" },
+        { "@type": "ListItem", "position": 3, "name": "Compte 401 \u2014 Fournisseurs" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quelle diff\u00e9rence entre le compte 401 et le compte 404 ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le compte 401 enregistre les dettes li\u00e9es au cycle d'exploitation, c'est-\u00e0-dire les achats de biens et de services consomm\u00e9s. Le compte 404 est r\u00e9serv\u00e9 aux dettes envers les fournisseurs d'immobilisations. La distinction est importante pour le bilan fonctionnel : les dettes du compte 401 relevent de l'exploitation et entrent dans le besoin en fonds de roulement, tandis que celles du compte 404 sont hors exploitation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le compte 401 peut-il pr\u00e9senter un solde d\u00e9biteur ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le compte 401 est par nature cr\u00e9diteur. Un solde d\u00e9biteur signale un avoir non encore utilis\u00e9, un acompte vers\u00e9 ou un double r\u00e8glement. \u00c0 la cl\u00f4ture, les soldes d\u00e9biteurs individuels doivent \u00eatre vir\u00e9s au compte 409 Fournisseurs d\u00e9biteurs afin de respecter le principe de non-compensation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quand utiliser le compte 408 plut\u00f4t que le compte 401 ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le compte 408 Fournisseurs, factures non parvenues re\u00e7oit \u00e0 la cl\u00f4ture les dettes correspondant \u00e0 des biens re\u00e7us ou \u00e0 des services rendus avant la date de cl\u00f4ture mais dont la facture n'est pas encore parvenue. L'\u00e9criture est contre-pass\u00e9e \u00e0 l'ouverture de l'exercice suivant."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Faut-il ouvrir un compte auxiliaire par fournisseur ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le plan comptable g\u00e9n\u00e9ral impose que la comptabilit\u00e9 permette de justifier le solde de chaque tiers. En pratique, cela suppose la tenue d'un compte auxiliaire par fournisseur, rattach\u00e9 au compte collectif 401. Le total des comptes auxiliaires doit \u00e0 tout moment \u00e9galer le solde du compte collectif."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="lien-evitement" href="#contenu">Aller au contenu principal</a>
+
+<div class="bandeau-service">
+  <div class="conteneur">
+    <span>Documentation comptable, fiscale et financière</span>
+    <span class="date-maj">Mise à jour du 24 juillet 2026</span>
+  </div>
+</div>
+
+<header class="entete">
+  <div class="conteneur">
+    <a class="logo" href="/">
+      <span class="logo-marque">Essence Compta</span>
+      <span class="logo-accroche">Comptabilité<br>et gestion d’entreprise</span>
+    </a>
+    <form class="recherche-entete" role="search" data-recherche action="/">
+      <label class="invisible" for="recherche-site">Rechercher sur le site</label>
+      <input type="search" id="recherche-site" name="q" placeholder="Rechercher un compte, une notion, un calcul">
+      <button type="submit">Rechercher</button>
+    </form>
+  </div>
+</header>
+
+<nav class="nav-principale" aria-label="Navigation principale">
+  <button class="bouton-menu" type="button" data-menu-bouton aria-controls="menu-principal">Rubriques</button>
+  <div class="conteneur">
+    <ul class="nav-liste" id="menu-principal" data-menu-liste>
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/gestion-financiere/">Gestion financière</a></li>
+      <li><a href="/comprendre-la-comptabilite/">Comprendre la comptabilité</a></li>
+      <li><a href="/comptabilite/" aria-current="page">Comptabilité</a></li>
+      <li><a href="/outils/">Outils</a></li>
+      <li><a href="/glossaire/">Glossaire</a></li>
+    </ul>
+  </div>
+</nav>
+
+<nav class="fil-ariane" aria-label="Fil d'Ariane">
+  <div class="conteneur">
+    <ol>
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/comptabilite/">Comptabilité</a></li>
+      <li aria-current="page">Compte 401 — Fournisseurs</li>
+    </ol>
+  </div>
+</nav>
+
+<div class="page">
+  <div class="grille-principale">
+
+    <main class="colonne-principale" id="contenu">
+
+      <div class="article-entete">
+        <p class="surtitre">Comptabilité · Classe 4 · Comptes de tiers</p>
+        <h1>Compte 401 — Fournisseurs</h1>
+        <p class="chapeau">Le compte 401 enregistre les dettes nées des achats de biens et de services relevant du cycle d’exploitation. Il constitue, avec le compte 411, l’un des deux comptes de tiers les plus mouvementés de la comptabilité courante.</p>
+        <p class="article-meta">
+          <span>Publié le 12 mai 2026</span>
+          <span>Mis à jour le 22 juillet 2026</span>
+          <span>Classe 4 — Comptes de tiers</span>
+        </p>
+      </div>
+
+      <div class="corps" data-corps>
+
+        <div class="sommaire" data-sommaire>
+          <p class="sommaire-titre">Sommaire</p>
+        </div>
+
+        <h2 id="definition">Définition</h2>
+
+        <div class="encadre encadre-definition">
+          <p class="encadre-titre">Définition</p>
+          <p>Le compte 401 « Fournisseurs » est un compte de passif qui constate les dettes de l’entreprise envers ses fournisseurs de biens et de services, dès lors que ces achats se rattachent au cycle d’exploitation. La dette est enregistrée à la date de la facture, indépendamment de la date de règlement.</p>
+        </div>
+
+        <p>Le compte 401 fonctionne comme un compte collectif : il totalise l’ensemble des dettes fournisseurs, tandis que le détail par tiers est tenu dans des comptes auxiliaires. Cette organisation répond à l’exigence de justification du solde de chaque tiers, sans pour autant surcharger la balance générale.</p>
+
+        <p>Son solde est normalement créditeur : il représente ce que l’entreprise doit à ses fournisseurs à la date considérée. Ce solde figure au passif du bilan, dans les dettes d’exploitation, et entre dans le calcul du besoin en fonds de roulement.</p>
+
+        <div class="pub">
+          <p class="pub-etiquette">Publicité</p>
+          <div class="pub-emplacement"></div>
+        </div>
+
+        <h2 id="emploi">Quand utiliser ce compte</h2>
+
+        <p>Le compte 401 s’emploie dès lors que trois conditions sont réunies :</p>
+
+        <ul>
+          <li>l’opération constitue un achat de biens ou de services ;</li>
+          <li>cet achat se rattache au cycle d’exploitation, c’est-à-dire qu’il est consommé dans l’activité courante ;</li>
+          <li>le règlement n’est pas intervenu simultanément à la facturation.</li>
+        </ul>
+
+        <p>Sont ainsi enregistrés au compte 401 les achats de marchandises et de matières premières, les fournitures consommables, les prestations de services, les honoraires, les loyers, les primes d’assurance et les frais de télécommunication, dès lors qu’ils font l’objet d’une facturation avec délai de paiement.</p>
+
+        <div class="tableau-defilant">
+          <table class="tableau">
+            <caption>Comptes de contrepartie usuels du compte 401</caption>
+            <thead>
+              <tr>
+                <th>Nature de l’achat</th>
+                <th>Compte de charge</th>
+                <th>Observation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Marchandises destinées à la revente</td>
+                <td class="compte">607</td>
+                <td>Entre dans le calcul de la marge commerciale</td>
+              </tr>
+              <tr>
+                <td>Matières premières</td>
+                <td class="compte">601</td>
+                <td>Activité de production</td>
+              </tr>
+              <tr>
+                <td>Électricité, eau, gaz</td>
+                <td class="compte">6061</td>
+                <td>Fournitures non stockables</td>
+              </tr>
+              <tr>
+                <td>Petit matériel, produits d’entretien</td>
+                <td class="compte">6063</td>
+                <td>Sous le seuil d’immobilisation</td>
+              </tr>
+              <tr>
+                <td>Honoraires d’expert-comptable, d’avocat</td>
+                <td class="compte">6226</td>
+                <td>À déclarer sur la DAS 2 au-delà de 1 200 €</td>
+              </tr>
+              <tr>
+                <td>Loyer de locaux professionnels</td>
+                <td class="compte">6132</td>
+                <td>TVA déductible si le bailleur a opté</td>
+              </tr>
+              <tr>
+                <td>Prime d’assurance</td>
+                <td class="compte">616</td>
+                <td>Opération exonérée de TVA</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="non-emploi">Quand ne pas utiliser ce compte</h2>
+
+        <p>Trois situations conduisent fréquemment à une imputation erronée au compte 401.</p>
+
+        <h3>L’acquisition d’une immobilisation</h3>
+
+        <p>Une dette née de l’acquisition d’un bien destiné à servir durablement l’activité relève du compte 404 « Fournisseurs d’immobilisations », et non du compte 401. La distinction n’est pas formelle : le bilan fonctionnel classe les dettes du compte 401 en dettes d’exploitation, qui viennent en diminution du besoin en fonds de roulement, tandis que celles du compte 404 sont retenues hors exploitation.</p>
+
+        <p>Une erreur d’imputation sur ce point fausse mécaniquement le calcul du besoin en fonds de roulement et, par voie de conséquence, l’analyse de l’équilibre financier.</p>
+
+        <h3>Le règlement au comptant</h3>
+
+        <p>Lorsque le paiement intervient simultanément à la livraison — achat réglé par carte bancaire ou en espèces — la dette n’a pas d’existence dans le temps. L’écriture peut être passée directement entre le compte de charge et le compte financier, sans transiter par le compte 401. Certains cabinets imposent néanmoins le passage systématique par un compte de tiers, par souci d’homogénéité du lettrage.</p>
+
+        <h3>Les dettes fiscales et sociales</h3>
+
+        <p>Les sommes dues à l’administration fiscale, aux organismes sociaux ou au personnel ne constituent pas des dettes fournisseurs. Elles relèvent des comptes 42, 43 et 44, alors même que leur exigibilité est comparable.</p>
+
+        <div class="encadre encadre-attention">
+          <p class="encadre-titre">Point de vigilance</p>
+          <p>Le critère déterminant n’est pas la nature du fournisseur mais celle de l’achat. Un même prestataire peut être crédité au compte 401 pour une prestation de maintenance et au compte 404 pour la vente d’un équipement immobilisé.</p>
+        </div>
+
+        <h2 id="ecritures">Écritures comptables</h2>
+
+        <h3>Enregistrement d’une facture d’achat</h3>
+
+        <p>Une facture de marchandises de 2 000 € hors taxes, au taux normal de 20 %, soit 2 400 € toutes taxes comprises, s’enregistre comme suit au journal des achats.</p>
+
+        <div class="ecriture">
+          <div class="ecriture-entete">
+            <span>Journal des achats — 14 mars 2026</span>
+            <span>Facture FA-2026-0318</span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th class="col-compte">Compte</th>
+                <th>Libellé</th>
+                <th class="col-montant">Débit</th>
+                <th class="col-montant">Crédit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-compte">607</td>
+                <td>Achats de marchandises</td>
+                <td class="col-montant">2 000,00</td>
+                <td class="col-montant"></td>
+              </tr>
+              <tr>
+                <td class="col-compte">44566</td>
+                <td>TVA déductible sur autres biens et services</td>
+                <td class="col-montant">400,00</td>
+                <td class="col-montant"></td>
+              </tr>
+              <tr>
+                <td class="col-compte">401</td>
+                <td class="credit-libelle">Fournisseurs</td>
+                <td class="col-montant"></td>
+                <td class="col-montant">2 400,00</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="2">Totaux</td>
+                <td class="col-montant">2 400,00</td>
+                <td class="col-montant">2 400,00</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <p>La charge est enregistrée pour son montant hors taxes : la TVA supportée n’est pas une charge pour l’entreprise assujettie, mais une créance sur le Trésor. Le compte 401 est crédité du montant toutes taxes comprises, qui correspond à la somme effectivement due au fournisseur.</p>
+
+        <h3>Règlement de la facture</h3>
+
+        <div class="ecriture">
+          <div class="ecriture-entete">
+            <span>Journal de banque — 13 avril 2026</span>
+            <span>Virement</span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th class="col-compte">Compte</th>
+                <th>Libellé</th>
+                <th class="col-montant">Débit</th>
+                <th class="col-montant">Crédit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-compte">401</td>
+                <td>Fournisseurs</td>
+                <td class="col-montant">2 400,00</td>
+                <td class="col-montant"></td>
+              </tr>
+              <tr>
+                <td class="col-compte">512</td>
+                <td class="credit-libelle">Banques</td>
+                <td class="col-montant"></td>
+                <td class="col-montant">2 400,00</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="2">Totaux</td>
+                <td class="col-montant">2 400,00</td>
+                <td class="col-montant">2 400,00</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <p>Le compte 401 est débité, ce qui annule la dette. Les deux écritures se lettrent : le solde du compte auxiliaire du fournisseur revient à zéro pour cette opération.</p>
+
+        <div class="pub">
+          <p class="pub-etiquette">Publicité</p>
+          <div class="pub-emplacement"></div>
+        </div>
+
+        <h3>Avoir reçu d’un fournisseur</h3>
+
+        <p>Un avoir de 300 € hors taxes, soit 360 € toutes taxes comprises, s’enregistre en sens inverse de la facture initiale.</p>
+
+        <div class="ecriture">
+          <div class="ecriture-entete">
+            <span>Journal des achats — 20 mars 2026</span>
+            <span>Avoir AV-2026-0044</span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th class="col-compte">Compte</th>
+                <th>Libellé</th>
+                <th class="col-montant">Débit</th>
+                <th class="col-montant">Crédit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-compte">401</td>
+                <td>Fournisseurs</td>
+                <td class="col-montant">360,00</td>
+                <td class="col-montant"></td>
+              </tr>
+              <tr>
+                <td class="col-compte">607</td>
+                <td class="credit-libelle">Achats de marchandises</td>
+                <td class="col-montant"></td>
+                <td class="col-montant">300,00</td>
+              </tr>
+              <tr>
+                <td class="col-compte">44566</td>
+                <td class="credit-libelle">TVA déductible sur autres biens et services</td>
+                <td class="col-montant"></td>
+                <td class="col-montant">60,00</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="2">Totaux</td>
+                <td class="col-montant">360,00</td>
+                <td class="col-montant">360,00</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <p>L’usage du compte 609 « Rabais, remises et ristournes obtenus » se justifie lorsque l’entreprise souhaite isoler les réductions commerciales pour les besoins de son analyse. Il n’est pas obligatoire : l’imputation directe au compte d’achat concerné reste régulière.</p>
+
+        <h2 id="cas-particuliers">Cas particuliers</h2>
+
+        <h3>Factures non parvenues à la clôture</h3>
+
+        <p>Le principe d’indépendance des exercices impose de rattacher à l’exercice les charges qui le concernent, même en l’absence de facture. Une livraison reçue le 28 décembre dont la facture parviendra en janvier doit être constatée au 31 décembre.</p>
+
+        <div class="ecriture">
+          <div class="ecriture-entete">
+            <span>Journal des opérations diverses — 31 décembre 2026</span>
+            <span>Écriture d’inventaire</span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th class="col-compte">Compte</th>
+                <th>Libellé</th>
+                <th class="col-montant">Débit</th>
+                <th class="col-montant">Crédit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-compte">607</td>
+                <td>Achats de marchandises</td>
+                <td class="col-montant">1 500,00</td>
+                <td class="col-montant"></td>
+              </tr>
+              <tr>
+                <td class="col-compte">4458</td>
+                <td>TVA sur factures non parvenues</td>
+                <td class="col-montant">300,00</td>
+                <td class="col-montant"></td>
+              </tr>
+              <tr>
+                <td class="col-compte">408</td>
+                <td class="credit-libelle">Fournisseurs — factures non parvenues</td>
+                <td class="col-montant"></td>
+                <td class="col-montant">1 800,00</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="2">Totaux</td>
+                <td class="col-montant">1 800,00</td>
+                <td class="col-montant">1 800,00</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <p>La TVA est portée dans un compte d’attente et non au compte 44566, car le droit à déduction ne prend naissance qu’à réception de la facture. L’écriture est contre-passée au premier jour de l’exercice suivant, la facture définitive étant ensuite enregistrée normalement.</p>
+
+        <h3>Acompte versé à la commande</h3>
+
+        <p>Un acompte versé avant réception constitue une créance sur le fournisseur, et non une réduction de dette. Il s’enregistre au débit du compte 4091 « Fournisseurs — avances et acomptes versés sur commandes ». À réception de la facture, l’acompte est imputé sur la dette globale.</p>
+
+        <h3>Escompte de règlement</h3>
+
+        <p>L’escompte obtenu pour paiement anticipé constitue un produit financier, enregistré au crédit du compte 765. Il ne vient pas diminuer le montant de l’achat, car sa nature est financière et non commerciale.</p>
+
+        <div class="ecriture">
+          <div class="ecriture-entete">
+            <span>Journal de banque — 20 mars 2026</span>
+            <span>Règlement anticipé, escompte 2 %</span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th class="col-compte">Compte</th>
+                <th>Libellé</th>
+                <th class="col-montant">Débit</th>
+                <th class="col-montant">Crédit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-compte">401</td>
+                <td>Fournisseurs</td>
+                <td class="col-montant">2 400,00</td>
+                <td class="col-montant"></td>
+              </tr>
+              <tr>
+                <td class="col-compte">765</td>
+                <td class="credit-libelle">Escomptes obtenus</td>
+                <td class="col-montant"></td>
+                <td class="col-montant">48,00</td>
+              </tr>
+              <tr>
+                <td class="col-compte">512</td>
+                <td class="credit-libelle">Banques</td>
+                <td class="col-montant"></td>
+                <td class="col-montant">2 352,00</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="2">Totaux</td>
+                <td class="col-montant">2 400,00</td>
+                <td class="col-montant">2 400,00</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <p>Lorsque l’escompte est mentionné sur la facture elle-même, il diminue la base d’imposition à la TVA. Lorsqu’il est accordé postérieurement, il donne lieu à un avoir rectificatif.</p>
+
+        <h3>Fournisseur étranger</h3>
+
+        <p>Les dettes libellées en devises sont converties au cours du jour de l’opération. À la clôture, elles sont réévaluées au cours de clôture ; l’écart constaté est porté en écart de conversion actif ou passif. Une perte latente donne lieu à une provision pour risques, en application du principe de prudence.</p>
+
+        <h2 id="erreurs">Erreurs fréquentes</h2>
+
+        <div class="encadre encadre-erreur">
+          <p class="encadre-titre">Erreurs relevées le plus souvent</p>
+          <ul>
+            <li><strong>Créditer le compte 401 du montant hors taxes.</strong> La dette envers le fournisseur porte sur le montant toutes taxes comprises, seul montant qu’il réclamera.</li>
+            <li><strong>Confondre les comptes 401 et 404.</strong> L’erreur est sans effet sur le résultat mais fausse le besoin en fonds de roulement et la lecture du bilan fonctionnel.</li>
+            <li><strong>Négliger le lettrage.</strong> Un compte auxiliaire non lettré rend impossible l’identification des factures effectivement impayées et compromet la justification du solde.</li>
+            <li><strong>Laisser subsister un solde débiteur au bilan.</strong> Le principe de non-compensation impose de virer les soldes débiteurs au compte 409 avant l’établissement des comptes annuels.</li>
+            <li><strong>Omettre les factures non parvenues.</strong> L’oubli minore les charges de l’exercice et majore d’autant le résultat, avec les conséquences fiscales correspondantes.</li>
+            <li><strong>Traiter l’escompte comme une réduction d’achat.</strong> Sa nature financière impose l’emploi du compte 765.</li>
+          </ul>
+        </div>
+
+        <h2 id="comptes-associes">Comptes associés</h2>
+
+        <div class="tableau-defilant">
+          <table class="tableau">
+            <thead>
+              <tr>
+                <th>Compte</th>
+                <th>Intitulé</th>
+                <th>Emploi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="compte">4011</td>
+                <td>Fournisseurs — achats de biens et prestations de services</td>
+                <td>Subdivision usuelle du compte collectif</td>
+              </tr>
+              <tr>
+                <td class="compte">4017</td>
+                <td>Fournisseurs — retenues de garantie</td>
+                <td>Sommes retenues contractuellement, courantes dans le bâtiment</td>
+              </tr>
+              <tr>
+                <td class="compte">403</td>
+                <td>Fournisseurs — effets à payer</td>
+                <td>Dette matérialisée par un effet de commerce</td>
+              </tr>
+              <tr>
+                <td class="compte">404</td>
+                <td>Fournisseurs d’immobilisations</td>
+                <td>Dettes hors exploitation</td>
+              </tr>
+              <tr>
+                <td class="compte">408</td>
+                <td>Fournisseurs — factures non parvenues</td>
+                <td>Charges à payer constatées à la clôture</td>
+              </tr>
+              <tr>
+                <td class="compte">409</td>
+                <td>Fournisseurs débiteurs</td>
+                <td>Acomptes versés, avoirs à recevoir</td>
+              </tr>
+              <tr>
+                <td class="compte">44566</td>
+                <td>TVA déductible sur autres biens et services</td>
+                <td>Contrepartie systématique des achats soumis à TVA</td>
+              </tr>
+              <tr>
+                <td class="compte">765</td>
+                <td>Escomptes obtenus</td>
+                <td>Produit financier lié au règlement anticipé</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="pub">
+          <p class="pub-etiquette">Publicité</p>
+          <div class="pub-emplacement"></div>
+        </div>
+
+        <h2 id="faq">Questions fréquentes</h2>
+
+        <div class="faq">
+          <div class="faq-item">
+            <h3 class="faq-question">Quelle différence entre le compte 401 et le compte 404 ?</h3>
+            <div class="faq-reponse">
+              <p>Le compte 401 enregistre les dettes liées au cycle d’exploitation, c’est-à-dire les achats de biens et de services consommés. Le compte 404 est réservé aux dettes envers les fournisseurs d’immobilisations. La distinction est déterminante pour le bilan fonctionnel : les dettes du compte 401 relèvent de l’exploitation et viennent en diminution du besoin en fonds de roulement, tandis que celles du compte 404 sont retenues hors exploitation.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-question">Le compte 401 peut-il présenter un solde débiteur ?</h3>
+            <div class="faq-reponse">
+              <p>Le compte 401 est par nature créditeur. Un solde débiteur signale un avoir non encore utilisé, un acompte versé ou un double règlement. À la clôture, les soldes débiteurs individuels doivent être virés au compte 409 « Fournisseurs débiteurs » afin de respecter le principe de non-compensation entre postes d’actif et de passif.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-question">Quand utiliser le compte 408 plutôt que le compte 401 ?</h3>
+            <div class="faq-reponse">
+              <p>Le compte 408 reçoit à la clôture les dettes correspondant à des biens reçus ou à des services rendus avant la date de clôture, mais dont la facture n’est pas encore parvenue. L’écriture est contre-passée à l’ouverture de l’exercice suivant, la facture définitive étant ensuite enregistrée au compte 401 selon la procédure habituelle.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-question">Faut-il ouvrir un compte auxiliaire par fournisseur ?</h3>
+            <div class="faq-reponse">
+              <p>Le plan comptable général impose que la comptabilité permette de justifier le solde de chaque tiers. En pratique, cela suppose la tenue d’un compte auxiliaire par fournisseur, rattaché au compte collectif 401. Le total des comptes auxiliaires doit à tout moment égaler le solde du compte collectif : cette égalité constitue un contrôle élémentaire de cohérence.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-question">Comment justifier le solde du compte 401 lors d’un contrôle ?</h3>
+            <div class="faq-reponse">
+              <p>La justification repose sur la balance auxiliaire fournisseurs à la date de clôture, accompagnée du détail des factures non réglées. Un compte correctement lettré fait apparaître directement les écritures ouvertes, qui doivent correspondre aux factures effectivement en attente de paiement.</p>
+            </div>
+          </div>
+        </div>
+
+        <h2 id="articles-lies">Articles liés</h2>
+
+        <ul class="liste-compacte">
+          <li><a href="/comptabilite/404-fournisseurs-immobilisations.html">Compte 404 — Fournisseurs d’immobilisations</a></li>
+          <li><a href="/comptabilite/408-fournisseurs-factures-non-parvenues.html">Compte 408 — Factures non parvenues</a></li>
+          <li><a href="/comptabilite/409-fournisseurs-debiteurs.html">Compte 409 — Fournisseurs débiteurs</a></li>
+          <li><a href="/comptabilite/411-clients.html">Compte 411 — Clients</a></li>
+          <li><a href="/comptabilite/44566-tva-deductible-sur-autres-biens-et-services.html">Compte 44566 — TVA déductible</a></li>
+          <li><a href="/comptabilite/607-achats-de-marchandises.html">Compte 607 — Achats de marchandises</a></li>
+          <li><a href="/comprendre-la-comptabilite/dettes.html">Les dettes au bilan</a></li>
+          <li><a href="/comprendre-la-comptabilite/cloture.html">Les travaux de clôture</a></li>
+          <li><a href="/gestion-financiere/besoin-en-fonds-de-roulement.html">Le besoin en fonds de roulement</a></li>
+          <li><a href="/gestion-financiere/tresorerie.html">La gestion de trésorerie</a></li>
+        </ul>
+
+        <p class="date-revision">Fiche publiée le 12 mai 2026, mise à jour le 22 juillet 2026. Les développements relatifs à la taxe sur la valeur ajoutée s’entendent sous réserve des dispositions applicables en France métropolitaine.</p>
+
+      </div>
+
+    </main>
+
+    <aside class="colonne-laterale">
+
+      <div class="bloc-lateral">
+        <h2 class="bloc-lateral-titre">Fiche signalétique</h2>
+        <table class="tableau">
+          <tbody>
+            <tr><td>Numéro</td><td class="mono">401</td></tr>
+            <tr><td>Classe</td><td>4 — Tiers</td></tr>
+            <tr><td>Nature</td><td>Passif</td></tr>
+            <tr><td>Solde usuel</td><td>Créditeur</td></tr>
+            <tr><td>Bilan fonctionnel</td><td>Dette d’exploitation</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="pub pub-laterale">
+        <p class="pub-etiquette">Publicité</p>
+        <div class="pub-emplacement"></div>
+      </div>
+
+      <div class="bloc-lateral">
+        <h2 class="bloc-lateral-titre">Subdivisions</h2>
+        <ul>
+          <li><span class="mono">4011</span> — Achats de biens et prestations de services</li>
+          <li><span class="mono">4017</span> — Retenues de garantie</li>
+          <li><span class="mono">4081</span> — Factures non parvenues</li>
+          <li><span class="mono">4091</span> — Avances et acomptes versés</li>
+        </ul>
+      </div>
+
+      <div class="bloc-lateral">
+        <h2 class="bloc-lateral-titre">Comptes voisins</h2>
+        <ul>
+          <li><a href="/comptabilite/404-fournisseurs-immobilisations.html">404 — Fournisseurs d’immobilisations</a></li>
+          <li><a href="/comptabilite/408-fournisseurs-factures-non-parvenues.html">408 — Factures non parvenues</a></li>
+          <li><a href="/comptabilite/409-fournisseurs-debiteurs.html">409 — Fournisseurs débiteurs</a></li>
+          <li><a href="/comptabilite/411-clients.html">411 — Clients</a></li>
+        </ul>
+      </div>
+
+      <div class="bloc-lateral">
+        <h2 class="bloc-lateral-titre">Délais de paiement</h2>
+        <p>Sauf convention contraire, le délai est de trente jours à compter de la réception des marchandises ou de l’exécution de la prestation. Le délai convenu ne peut excéder soixante jours à compter de la date d’émission de la facture, ou quarante-cinq jours fin de mois.</p>
+        <p class="note">Article L441-10 du Code de commerce.</p>
+      </div>
+
+    </aside>
+
+  </div>
+</div>
+
+<footer class="pied">
+  <div class="conteneur">
+    <div class="pied-grille">
+
+      <div>
+        <h2>Essence Compta</h2>
+        <p>Documentation consacrée à la comptabilité générale, à la gestion financière et à la fiscalité des entreprises.</p>
+        <p>Les fiches s’appuient sur le plan comptable général et sur les textes fiscaux en vigueur à leur date de rédaction.</p>
+      </div>
+
+      <div>
+        <h2>Rubriques</h2>
+        <ul>
+          <li><a href="/gestion-financiere/">Gestion financière</a></li>
+          <li><a href="/comprendre-la-comptabilite/">Comprendre la comptabilité</a></li>
+          <li><a href="/comptabilite/">Comptabilité</a></li>
+          <li><a href="/outils/">Outils</a></li>
+          <li><a href="/glossaire/">Glossaire</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Consultés fréquemment</h2>
+        <ul>
+          <li><a href="/outils/calculateur-tva.html">Calculateur de TVA</a></li>
+          <li><a href="/comptabilite/401-fournisseurs.html">Compte 401 — Fournisseurs</a></li>
+          <li><a href="/comptabilite/411-clients.html">Compte 411 — Clients</a></li>
+          <li><a href="/gestion-financiere/besoin-en-fonds-de-roulement.html">Besoin en fonds de roulement</a></li>
+          <li><a href="/comprendre-la-comptabilite/plan-comptable-general.html">Plan comptable général</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Le site</h2>
+        <ul>
+          <li><a href="/a-propos.html">La démarche éditoriale</a></li>
+          <li><a href="/mentions-legales.html">Mentions légales</a></li>
+          <li><a href="/politique-de-confidentialite.html">Politique de confidentialité</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/sitemap.xml">Plan du site</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="pied-bas">
+      <span>© 2026 Essence Compta. Tous droits réservés.</span>
+      <ul>
+        <li><a href="/mentions-legales.html">Mentions légales</a></li>
+        <li><a href="/politique-de-confidentialite.html">Confidentialité</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/app.js"></script>
+</body>
+</html>

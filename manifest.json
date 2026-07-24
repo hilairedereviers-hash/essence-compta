@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Essence Compta — Comptabilité, gestion financière et fiscalité</title>
+<meta name="description" content="Documentation comptable et financière : fiches du plan comptable général, méthodes de gestion, écritures commentées, calculateurs et glossaire de 300 définitions.">
+<link rel="canonical" href="https://essence-compta.fr/">
+<meta name="theme-color" content="#217346">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Essence Compta">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Essence Compta — Comptabilité, gestion financière et fiscalité">
+<meta property="og:description" content="Documentation comptable et financière : fiches du plan comptable général, méthodes de gestion, écritures commentées, calculateurs et glossaire.">
+<meta property="og:url" content="https://essence-compta.fr/">
+<meta name="twitter:card" content="summary">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/images/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Essence Compta",
+  "url": "https://essence-compta.fr/",
+  "inLanguage": "fr-FR",
+  "description": "Documentation comptable, fiscale et financière à destination des dirigeants, des étudiants et des professionnels du chiffre.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Essence Compta",
+    "url": "https://essence-compta.fr/"
+  }
+}
+</script>
+</head>
+<body>
+
+<a class="lien-evitement" href="#contenu">Aller au contenu principal</a>
+
+<div class="bandeau-service">
+  <div class="conteneur">
+    <span>Documentation comptable, fiscale et financière</span>
+    <span class="date-maj">Mise à jour du 24 juillet 2026</span>
+  </div>
+</div>
+
+<header class="entete">
+  <div class="conteneur">
+    <a class="logo" href="/">
+      <span class="logo-marque">Essence Compta</span>
+      <span class="logo-accroche">Comptabilité<br>et gestion d’entreprise</span>
+    </a>
+    <form class="recherche-entete" role="search" data-recherche action="/">
+      <label class="invisible" for="recherche-site">Rechercher sur le site</label>
+      <input type="search" id="recherche-site" name="q" placeholder="Rechercher un compte, une notion, un calcul">
+      <button type="submit">Rechercher</button>
+    </form>
+  </div>
+</header>
+
+<nav class="nav-principale" aria-label="Navigation principale">
+  <button class="bouton-menu" type="button" data-menu-bouton aria-controls="menu-principal">Rubriques</button>
+  <div class="conteneur">
+    <ul class="nav-liste" id="menu-principal" data-menu-liste>
+      <li><a href="/" aria-current="page">Accueil</a></li>
+      <li><a href="/gestion-financiere/">Gestion financière</a></li>
+      <li><a href="/comprendre-la-comptabilite/">Comprendre la comptabilité</a></li>
+      <li><a href="/comptabilite/">Comptabilité</a></li>
+      <li><a href="/outils/">Outils</a></li>
+      <li><a href="/glossaire/">Glossaire</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page">
+  <div class="grille-principale">
+
+    <main class="colonne-principale" id="contenu">
+
+      <div class="bloc">
+        <h1>Comptabilité, gestion financière et fiscalité</h1>
+        <p class="chapeau">Essence Compta réunit une documentation de référence sur la tenue des comptes, l’analyse financière et la fiscalité des entreprises. Les fiches sont rédigées à partir du plan comptable général et du Code général des impôts, et illustrées par des écritures et des cas chiffrés.</p>
+
+        <div class="grille-3">
+          <div>
+            <h3>Une documentation structurée</h3>
+            <p>Chaque compte du plan comptable général fait l’objet d’une fiche autonome : définition, conditions d’emploi, écritures types, cas particuliers et comptes voisins.</p>
+          </div>
+          <div>
+            <h3>Des calculs vérifiables</h3>
+            <p>Les calculateurs affichent le détail des étapes intermédiaires. La formule employée et ses limites sont explicitées sous chaque outil.</p>
+          </div>
+          <div>
+            <h3>Un vocabulaire précis</h3>
+            <p>Le glossaire recense les termes de la comptabilité, de la fiscalité et de l’analyse financière, avec renvoi vers les fiches détaillées.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pub">
+        <p class="pub-etiquette">Publicité</p>
+        <div class="pub-emplacement"></div>
+      </div>
+
+      <div class="bloc">
+        <h2 class="bloc-titre">Derniers articles<a class="lien-tout" href="/comprendre-la-comptabilite/">Toutes les publications</a></h2>
+        <ul class="liste-articles">
+          <li>
+            <a class="titre" href="/comprendre-la-comptabilite/amortissements.html">Les amortissements : base amortissable, durée d’utilisation et plan d’amortissement</a>
+            <p class="resume">La durée d’amortissement retenue en comptabilité est la durée réelle d’utilisation du bien, qui ne coïncide pas nécessairement avec les durées d’usage admises en fiscalité. L’écart se traite par voie d’amortissement dérogatoire.</p>
+            <p class="meta">Comprendre la comptabilité — 18 juillet 2026</p>
+          </li>
+          <li>
+            <a class="titre" href="/comptabilite/44566-tva-deductible-sur-autres-biens-et-services.html">Compte 44566 : la TVA déductible sur autres biens et services</a>
+            <p class="resume">Le compte enregistre la taxe grevant les achats de biens et de services autres que les immobilisations. Son solde dépend du fait générateur et de l’exigibilité, qui divergent entre livraisons de biens et prestations de services.</p>
+            <p class="meta">Comptabilité — 15 juillet 2026</p>
+          </li>
+          <li>
+            <a class="titre" href="/gestion-financiere/besoin-en-fonds-de-roulement.html">Le besoin en fonds de roulement : mesure, interprétation et leviers d’action</a>
+            <p class="resume">Le besoin en fonds de roulement traduit le décalage entre les encaissements et les décaissements liés à l’exploitation. Son suivi en jours de chiffre d’affaires permet de neutraliser l’effet de la saisonnalité.</p>
+            <p class="meta">Gestion financière — 11 juillet 2026</p>
+          </li>
+          <li>
+            <a class="titre" href="/comprendre-la-comptabilite/plan-comptable-general.html">Le plan comptable général : structure décimale et logique des sept classes</a>
+            <p class="resume">La codification décimale n’est pas arbitraire : elle reflète l’opposition entre comptes de bilan et comptes de gestion, et permet de retrouver la nature d’une opération à partir du seul numéro de compte.</p>
+            <p class="meta">Comprendre la comptabilité — 8 juillet 2026</p>
+          </li>
+          <li>
+            <a class="titre" href="/gestion-financiere/seuil-de-rentabilite.html">Le seuil de rentabilité : du chiffre d’affaires critique au point mort</a>
+            <p class="resume">Le calcul suppose une distinction stable entre charges fixes et charges variables. Cette hypothèse limite la portée du résultat dès que l’activité franchit un palier de capacité.</p>
+            <p class="meta">Gestion financière — 4 juillet 2026</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="grille-2">
+        <div class="bloc">
+          <h2 class="bloc-titre">Les dernières fiches « Comptabiliser… »</h2>
+          <ul class="liste-comptes">
+            <li><span class="numero">401</span><a href="/comptabilite/401-fournisseurs.html">Fournisseurs</a></li>
+            <li><span class="numero">411</span><a href="/comptabilite/411-clients.html">Clients</a></li>
+            <li><span class="numero">512</span><a href="/comptabilite/512-banques.html">Banques</a></li>
+            <li><span class="numero">606</span><a href="/comptabilite/606-achats-non-stockes.html">Achats non stockés de matières et fournitures</a></li>
+            <li><span class="numero">6063</span><a href="/comptabilite/6063-fournitures-entretien.html">Fournitures d’entretien et petit équipement</a></li>
+            <li><span class="numero">44566</span><a href="/comptabilite/44566-tva-deductible-sur-autres-biens-et-services.html">TVA déductible sur autres biens et services</a></li>
+            <li><span class="numero">44571</span><a href="/comptabilite/44571-tva-collectee.html">TVA collectée</a></li>
+            <li><span class="numero">681</span><a href="/comptabilite/681-dotations-amortissements.html">Dotations aux amortissements et provisions</a></li>
+            <li><span class="numero">706</span><a href="/comptabilite/706-prestations-de-services.html">Prestations de services</a></li>
+          </ul>
+        </div>
+
+        <div class="bloc">
+          <h2 class="bloc-titre">Les derniers calculateurs</h2>
+          <ul class="liste-compacte liste-compacte-1col">
+            <li><a href="/outils/calculateur-tva.html">Calculateur de TVA — HT vers TTC et TTC vers HT</a></li>
+            <li><a href="/outils/calculateur-seuil-de-rentabilite.html">Seuil de rentabilité et point mort</a></li>
+            <li><a href="/outils/calculateur-bfr.html">Besoin en fonds de roulement</a></li>
+            <li><a href="/outils/calculateur-caf.html">Capacité d’autofinancement</a></li>
+            <li><a href="/outils/calculateur-amortissement-lineaire.html">Amortissement linéaire avec prorata temporis</a></li>
+            <li><a href="/outils/calculateur-emprunt.html">Mensualité d’emprunt et coût du crédit</a></li>
+            <li><a href="/outils/calculateur-marge-commerciale.html">Marge commerciale, taux de marge et taux de marque</a></li>
+            <li><a href="/outils/calculateur-fonds-de-roulement.html">Fonds de roulement et trésorerie nette</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pub">
+        <p class="pub-etiquette">Publicité</p>
+        <div class="pub-emplacement"></div>
+      </div>
+
+      <div class="bloc">
+        <h2 class="bloc-titre">Par thème</h2>
+        <div class="grille-2">
+          <div>
+            <div class="carte-rubrique">
+              <h3><a href="/gestion-financiere/">Gestion financière</a></h3>
+              <p>Trésorerie, besoin en fonds de roulement, marges, ratios et pilotage de l’activité.</p>
+              <ul class="liste-compacte liste-compacte-1col">
+                <li><a href="/gestion-financiere/besoin-en-fonds-de-roulement.html">Besoin en fonds de roulement</a></li>
+                <li><a href="/gestion-financiere/seuil-de-rentabilite.html">Seuil de rentabilité</a></li>
+                <li><a href="/gestion-financiere/capacite-autofinancement.html">Capacité d’autofinancement</a></li>
+              </ul>
+            </div>
+            <div class="carte-rubrique">
+              <h3><a href="/comprendre-la-comptabilite/">Comprendre la comptabilité</a></h3>
+              <p>Principes, documents de synthèse, écritures et travaux d’inventaire.</p>
+              <ul class="liste-compacte liste-compacte-1col">
+                <li><a href="/comprendre-la-comptabilite/plan-comptable-general.html">Le plan comptable général</a></li>
+                <li><a href="/comprendre-la-comptabilite/amortissements.html">Les amortissements</a></li>
+                <li><a href="/comprendre-la-comptabilite/ecritures-comptables.html">Les écritures comptables</a></li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div class="carte-rubrique">
+              <h3><a href="/comptabilite/">Comptabilité</a></h3>
+              <p>Une fiche par compte du plan comptable général, des classes 1 à 7.</p>
+              <ul class="liste-compacte liste-compacte-1col">
+                <li><a href="/comptabilite/401-fournisseurs.html">401 — Fournisseurs</a></li>
+                <li><a href="/comptabilite/411-clients.html">411 — Clients</a></li>
+                <li><a href="/comptabilite/512-banques.html">512 — Banques</a></li>
+              </ul>
+            </div>
+            <div class="carte-rubrique">
+              <h3><a href="/outils/">Outils</a></h3>
+              <p>Calculateurs de gestion et de fiscalité, avec le détail des étapes de calcul.</p>
+              <ul class="liste-compacte liste-compacte-1col">
+                <li><a href="/outils/calculateur-tva.html">Calculateur de TVA</a></li>
+                <li><a href="/outils/calculateur-bfr.html">Calculateur de BFR</a></li>
+                <li><a href="/outils/calculateur-emprunt.html">Calculateur d’emprunt</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bloc">
+        <h2 class="bloc-titre">Glossaire<a class="lien-tout" href="/glossaire/">Accéder au glossaire</a></h2>
+        <p>Le glossaire rassemble les termes employés en comptabilité générale, en fiscalité et en analyse financière. Chaque entrée renvoie vers la fiche correspondante lorsqu’elle existe.</p>
+        <dl class="liste-definitions">
+          <dt><a href="/glossaire/amortissement.html">Amortissement</a></dt>
+          <dd>Constatation comptable de la consommation des avantages économiques attendus d’un actif dont l’utilisation est déterminable dans le temps.</dd>
+          <dt><a href="/glossaire/bilan.html">Bilan</a></dt>
+          <dd>État de synthèse décrivant, à la date de clôture, le patrimoine de l’entreprise sous forme d’emplois et de ressources.</dd>
+          <dt><a href="/glossaire/exigibilite.html">Exigibilité</a></dt>
+          <dd>Moment à partir duquel le Trésor est fondé à réclamer le paiement de la taxe. En matière de TVA, l’exigibilité se distingue du fait générateur pour les prestations de services.</dd>
+        </dl>
+      </div>
+
+    </main>
+
+    <aside class="colonne-laterale">
+
+      <div class="bloc-lateral">
+        <h2 class="bloc-lateral-titre">Articles populaires</h2>
+        <ol class="classement">
+          <li><a href="/comptabilite/44571-tva-collectee.html">Compte 44571 : la TVA collectée</a></li>
+          <li><a href="/outils/calculateur-tva.html">Calculateur de TVA</a></li>
+          <li><a href="/gestion-financiere/besoin-en-fonds-de-roulement.html">Le besoin en fonds de roulement</a></li>
+          <li><a href="/comptabilite/606-achats-non-stockes.html">Compte 606 : achats non stockés</a></li>
+          <li><a href="/comprendre-la-comptabilite/plan-comptable-general.html">Le plan comptable général</a></li>
+          <li><a href="/comptabilite/401-fournisseurs.html">Compte 401 : fournisseurs</a></li>
+          <li><a href="/gestion-financiere/seuil-de-rentabilite.html">Le seuil de rentabilité</a></li>
+        </ol>
+      </div>
+
+      <div class="pub pub-laterale">
+        <p class="pub-etiquette">Publicité</p>
+        <div class="pub-emplacement"></div>
+      </div>
+
+      <div class="bloc-lateral">
+        <h2 class="bloc-lateral-titre">Les classes du plan comptable</h2>
+        <ul>
+          <li><a href="/comptabilite/#classe-1">Classe 1 — Comptes de capitaux</a></li>
+          <li><a href="/comptabilite/#classe-2">Classe 2 — Comptes d’immobilisations</a></li>
+          <li><a href="/comptabilite/#classe-3">Classe 3 — Comptes de stocks et en-cours</a></li>
+          <li><a href="/comptabilite/#classe-4">Classe 4 — Comptes de tiers</a></li>
+          <li><a href="/comptabilite/#classe-5">Classe 5 — Comptes financiers</a></li>
+          <li><a href="/comptabilite/#classe-6">Classe 6 — Comptes de charges</a></li>
+          <li><a href="/comptabilite/#classe-7">Classe 7 — Comptes de produits</a></li>
+        </ul>
+      </div>
+
+      <div class="bloc-lateral">
+        <h2 class="bloc-lateral-titre">Taux de TVA en vigueur</h2>
+        <table class="tableau">
+          <tbody>
+            <tr><td>Taux normal</td><td class="num">20 %</td></tr>
+            <tr><td>Taux intermédiaire</td><td class="num">10 %</td></tr>
+            <tr><td>Taux réduit</td><td class="num">5,5 %</td></tr>
+            <tr><td>Taux particulier</td><td class="num">2,1 %</td></tr>
+          </tbody>
+        </table>
+        <p class="note">France métropolitaine. Des taux spécifiques s’appliquent en Corse et dans les départements d’outre-mer.</p>
+      </div>
+
+      <div class="bloc-lateral">
+        <h2 class="bloc-lateral-titre">À propos</h2>
+        <p>Les contenus publiés ont une vocation documentaire. Ils ne se substituent pas à l’avis d’un professionnel du chiffre saisi d’une situation particulière.</p>
+        <p><a href="/a-propos.html">La démarche éditoriale</a></p>
+      </div>
+
+    </aside>
+
+  </div>
+</div>
+
+<footer class="pied">
+  <div class="conteneur">
+    <div class="pied-grille">
+
+      <div>
+        <h2>Essence Compta</h2>
+        <p>Documentation consacrée à la comptabilité générale, à la gestion financière et à la fiscalité des entreprises.</p>
+        <p>Les fiches s’appuient sur le plan comptable général et sur les textes fiscaux en vigueur à leur date de rédaction.</p>
+      </div>
+
+      <div>
+        <h2>Rubriques</h2>
+        <ul>
+          <li><a href="/gestion-financiere/">Gestion financière</a></li>
+          <li><a href="/comprendre-la-comptabilite/">Comprendre la comptabilité</a></li>
+          <li><a href="/comptabilite/">Comptabilité</a></li>
+          <li><a href="/outils/">Outils</a></li>
+          <li><a href="/glossaire/">Glossaire</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Consultés fréquemment</h2>
+        <ul>
+          <li><a href="/outils/calculateur-tva.html">Calculateur de TVA</a></li>
+          <li><a href="/comptabilite/401-fournisseurs.html">Compte 401 — Fournisseurs</a></li>
+          <li><a href="/comptabilite/411-clients.html">Compte 411 — Clients</a></li>
+          <li><a href="/gestion-financiere/besoin-en-fonds-de-roulement.html">Besoin en fonds de roulement</a></li>
+          <li><a href="/comprendre-la-comptabilite/plan-comptable-general.html">Plan comptable général</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Le site</h2>
+        <ul>
+          <li><a href="/a-propos.html">La démarche éditoriale</a></li>
+          <li><a href="/mentions-legales.html">Mentions légales</a></li>
+          <li><a href="/politique-de-confidentialite.html">Politique de confidentialité</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/sitemap.xml">Plan du site</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="pied-bas">
+      <span>© 2026 Essence Compta. Tous droits réservés.</span>
+      <ul>
+        <li><a href="/mentions-legales.html">Mentions légales</a></li>
+        <li><a href="/politique-de-confidentialite.html">Confidentialité</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Ressources nécessaires au rendu
+Allow: /css/
+Allow: /js/
+Allow: /images/
+
+Sitemap: https://essence-compta.fr/sitemap.xml

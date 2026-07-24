@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le plan comptable général : structure et logique des sept classes | Essence Compta</title>
+<meta name="description" content="Comprendre la codification décimale du plan comptable général : classes, comptes principaux, subdivisions, et lecture d’un numéro de compte inconnu.">
+<link rel="canonical" href="https://essence-compta.fr/comprendre-la-comptabilite/plan-comptable-general.html">
+<meta name="theme-color" content="#217346">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Essence Compta">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Le plan comptable général : structure et logique des sept classes | Essence Compta">
+<meta property="og:description" content="Comprendre la codification décimale du plan comptable général : classes, comptes principaux, subdivisions, et lecture d’un numéro de compte inconnu.">
+<meta property="og:url" content="https://essence-compta.fr/comprendre-la-comptabilite/plan-comptable-general.html">
+<meta name="twitter:card" content="summary">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/images/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Le plan comptable g\u00e9n\u00e9ral : structure d\u00e9cimale et logique des sept classes",
+      "description": "La codification d\u00e9cimale du plan comptable g\u00e9n\u00e9ral permet de retrouver la nature d'une op\u00e9ration \u00e0 partir du seul num\u00e9ro de compte.",
+      "inLanguage": "fr-FR",
+      "datePublished": "2026-02-05",
+      "dateModified": "2026-07-08",
+      "author": { "@type": "Organization", "name": "Essence Compta" },
+      "publisher": { "@type": "Organization", "name": "Essence Compta" },
+      "mainEntityOfPage": "https://essence-compta.fr/comprendre-la-comptabilite/plan-comptable-general.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://essence-compta.fr/" },
+        { "@type": "ListItem", "position": 2, "name": "Comprendre la comptabilit\u00e9", "item": "https://essence-compta.fr/comprendre-la-comptabilite/" },
+        { "@type": "ListItem", "position": 3, "name": "Le plan comptable g\u00e9n\u00e9ral" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Le plan comptable g\u00e9n\u00e9ral est-il obligatoire ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui pour toute entit\u00e9 soumise \u00e0 l'obligation d'\u00e9tablir des comptes annuels selon les r\u00e8gles fran\u00e7aises. Trois syst\u00e8mes de pr\u00e9sentation coexistent : abr\u00e9g\u00e9, de base et d\u00e9velopp\u00e9, selon la taille de l'entreprise."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Peut-on cr\u00e9er ses propres comptes ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Une entreprise peut subdiviser les comptes du plan comptable en ajoutant des chiffres suppl\u00e9mentaires, \u00e0 condition que la subdivision reste rattach\u00e9e au compte principal dont elle d\u00e9pend. Elle ne peut en revanche pas modifier le sens des comptes existants."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="lien-evitement" href="#contenu">Aller au contenu principal</a>
+
+<div class="bandeau-service">
+  <div class="conteneur">
+    <span>Documentation comptable, fiscale et financière</span>
+    <span class="date-maj">Mise à jour du 24 juillet 2026</span>
+  </div>
+</div>
+
+<header class="entete">
+  <div class="conteneur">
+    <a class="logo" href="/">
+      <span class="logo-marque">Essence Compta</span>
+      <span class="logo-accroche">Comptabilité<br>et gestion d’entreprise</span>
+    </a>
+    <form class="recherche-entete" role="search" data-recherche action="/">
+      <label class="invisible" for="recherche-site">Rechercher sur le site</label>
+      <input type="search" id="recherche-site" name="q" placeholder="Rechercher un compte, une notion, un calcul">
+      <button type="submit">Rechercher</button>
+    </form>
+  </div>
+</header>
+
+<nav class="nav-principale" aria-label="Navigation principale">
+  <button class="bouton-menu" type="button" data-menu-bouton aria-controls="menu-principal">Rubriques</button>
+  <div class="conteneur">
+    <ul class="nav-liste" id="menu-principal" data-menu-liste>
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/gestion-financiere/">Gestion financière</a></li>
+      <li><a href="/comprendre-la-comptabilite/" aria-current="page">Comprendre la comptabilité</a></li>
+      <li><a href="/comptabilite/">Comptabilité</a></li>
+      <li><a href="/outils/">Outils</a></li>
+      <li><a href="/glossaire/">Glossaire</a></li>
+    </ul>
+  </div>
+</nav>
+
+<nav class="fil-ariane" aria-label="Fil d'Ariane">
+  <div class="conteneur">
+    <ol>
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/comprendre-la-comptabilite/">Comprendre la comptabilité</a></li>
+      <li aria-current="page">Le plan comptable général</li>
+    </ol>
+  </div>
+</nav>
+
+<div class="page">
+  <div class="grille-principale">
+
+    <main class="colonne-principale" id="contenu">
+
+      <div class="article-entete">
+        <p class="surtitre">Comprendre la comptabilité · Les fondements</p>
+        <h1>Le plan comptable général</h1>
+        <p class="chapeau">La codification du plan comptable général n’est pas une nomenclature arbitraire à mémoriser. Elle obéit à une logique décimale qui permet, à partir du seul numéro d’un compte, d’en déduire la nature, la place au bilan ou au compte de résultat, et le sens habituel du solde.</p>
+        <p class="article-meta">
+          <span>Publié le 5 février 2026</span>
+          <span>Mis à jour le 8 juillet 2026</span>
+        </p>
+      </div>
+
+      <div class="corps" data-corps>
+
+        <div class="sommaire" data-sommaire>
+          <p class="sommaire-titre">Sommaire</p>
+        </div>
+
+        <h2 id="definition">Définition</h2>
+
+        <div class="encadre encadre-definition">
+          <p class="encadre-titre">Définition</p>
+          <p>Le plan comptable général est le recueil des règles de comptabilisation, d’évaluation et de présentation des comptes applicables aux entités soumises aux règles comptables françaises. Il comprend une nomenclature de comptes organisée selon une codification décimale.</p>
+        </div>
+
+        <p>Le texte en vigueur résulte du règlement n° 2014-03 de l’Autorité des normes comptables, homologué par arrêté et régulièrement modifié depuis. Il s’impose à toute entité tenue d’établir des comptes annuels selon les règles françaises, quelle que soit sa forme juridique.</p>
+
+        <h2 id="structure">La structure décimale</h2>
+
+        <p>Chaque chiffre du numéro de compte porte une information, de la plus générale à la plus précise. Le premier chiffre désigne la classe, le deuxième le compte principal, le troisième le compte divisionnaire, le quatrième la sous-subdivision.</p>
+
+        <div class="tableau-defilant">
+          <table class="tableau">
+            <caption>Décomposition du compte 6063</caption>
+            <thead>
+              <tr>
+                <th>Niveau</th>
+                <th>Code</th>
+                <th>Intitulé</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Classe</td><td class="compte">6</td><td>Comptes de charges</td></tr>
+              <tr><td>Compte principal</td><td class="compte">60</td><td>Achats</td></tr>
+              <tr><td>Compte divisionnaire</td><td class="compte">606</td><td>Achats non stockés de matières et fournitures</td></tr>
+              <tr><td>Sous-compte</td><td class="compte">6063</td><td>Fournitures d’entretien et de petit équipement</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Cette structure autorise un degré de détail variable selon les besoins. Une petite entreprise peut se contenter du compte 606 ; une entreprise industrielle subdivisera jusqu’au cinquième ou sixième chiffre pour distinguer ses familles d’approvisionnement.</p>
+
+        <div class="encadre">
+          <p class="encadre-titre">Règle de subdivision</p>
+          <p>Une entreprise peut créer des subdivisions en ajoutant des chiffres à un compte existant, à condition que la subdivision reste rattachée au compte dont elle dépend. Le compte 60631 relève nécessairement du compte 6063, lui-même du 606. Il n’est en revanche pas permis de détourner le sens d’un compte du plan.</p>
+        </div>
+
+        <div class="pub">
+          <p class="pub-etiquette">Publicité</p>
+          <div class="pub-emplacement"></div>
+        </div>
+
+        <h2 id="classes">La logique des sept classes</h2>
+
+        <p>La division majeure oppose les comptes de bilan, numérotés de 1 à 5, aux comptes de gestion, numérotés 6 et 7. Cette distinction commande la lecture de toute écriture.</p>
+
+        <div class="tableau-defilant">
+          <table class="tableau">
+            <caption>Les sept classes du plan comptable général</caption>
+            <thead>
+              <tr>
+                <th>Classe</th>
+                <th>Contenu</th>
+                <th>État</th>
+                <th>Solde usuel</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="compte">1</td><td>Comptes de capitaux</td><td>Bilan — passif</td><td>Créditeur</td></tr>
+              <tr><td class="compte">2</td><td>Comptes d’immobilisations</td><td>Bilan — actif</td><td>Débiteur</td></tr>
+              <tr><td class="compte">3</td><td>Comptes de stocks et en-cours</td><td>Bilan — actif</td><td>Débiteur</td></tr>
+              <tr><td class="compte">4</td><td>Comptes de tiers</td><td>Bilan — actif ou passif</td><td>Variable</td></tr>
+              <tr><td class="compte">5</td><td>Comptes financiers</td><td>Bilan — actif ou passif</td><td>Variable</td></tr>
+              <tr><td class="compte">6</td><td>Comptes de charges</td><td>Compte de résultat</td><td>Débiteur</td></tr>
+              <tr><td class="compte">7</td><td>Comptes de produits</td><td>Compte de résultat</td><td>Créditeur</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Deux conséquences pratiques découlent de cette organisation.</p>
+
+        <p>D’abord, une opération qui n’affecte que des comptes des classes 1 à 5 est sans incidence sur le résultat. Le règlement d’une facture fournisseur, qui débite le compte 401 et crédite le compte 512, modifie la structure du bilan sans enrichir ni appauvrir l’entreprise. C’est la facture initiale, qui a mouvementé un compte de classe 6, qui a constaté la charge.</p>
+
+        <p>Ensuite, les comptes de classes 6 et 7 sont soldés à la clôture par le compte de résultat, puis repartent à zéro. Les comptes de bilan, eux, conservent leur solde d’un exercice à l’autre : ils décrivent un état, non un flux.</p>
+
+        <div class="encadre encadre-texte">
+          <p class="encadre-titre">Une symétrie utile à la mémorisation</p>
+          <p>Les comptes 6 et 7 se répondent par leur second chiffre : 60 achats et 70 ventes, 61 services extérieurs et 71 production stockée, 66 charges financières et 76 produits financiers, 67 charges exceptionnelles et 77 produits exceptionnels, 68 dotations et 78 reprises. Cette symétrie facilite la recherche du compte de contrepartie.</p>
+        </div>
+
+        <h2 id="lecture">Lire un compte inconnu</h2>
+
+        <p>La logique décimale permet d’interpréter un compte jamais rencontré. Soit le compte 6288.</p>
+
+        <ul>
+          <li>Le <strong>6</strong> initial indique une charge : l’opération diminue le résultat.</li>
+          <li>Le <strong>62</strong> situe la charge parmi les autres services extérieurs.</li>
+          <li>Le <strong>628</strong> désigne les charges diverses de cette catégorie.</li>
+          <li>Le <strong>6288</strong> précise qu’il s’agit d’un poste résiduel.</li>
+        </ul>
+
+        <p>Sans consulter la nomenclature, on sait que ce compte enregistre une charge d’exploitation externe, de nature diverse, au solde débiteur, figurant au compte de résultat.</p>
+
+        <div class="pub">
+          <p class="pub-etiquette">Publicité</p>
+          <div class="pub-emplacement"></div>
+        </div>
+
+        <h2 id="cas-pratique">Cas pratique</h2>
+
+        <p>Une entreprise acquiert un ordinateur de 1 800 € hors taxes destiné à un usage durable. Quel compte retenir ?</p>
+
+        <p>La question n’est pas de savoir si l’ordinateur est cher, mais s’il est destiné à servir durablement l’activité. Tel étant le cas, il relève de la classe 2, et plus précisément du compte 2183 « Matériel de bureau et matériel informatique ».</p>
+
+        <div class="ecriture">
+          <div class="ecriture-entete">
+            <span>Journal des achats</span>
+            <span>Acquisition de matériel informatique</span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th class="col-compte">Compte</th>
+                <th>Libellé</th>
+                <th class="col-montant">Débit</th>
+                <th class="col-montant">Crédit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-compte">2183</td>
+                <td>Matériel de bureau et matériel informatique</td>
+                <td class="col-montant">1 800,00</td>
+                <td class="col-montant"></td>
+              </tr>
+              <tr>
+                <td class="col-compte">44562</td>
+                <td>TVA déductible sur immobilisations</td>
+                <td class="col-montant">360,00</td>
+                <td class="col-montant"></td>
+              </tr>
+              <tr>
+                <td class="col-compte">404</td>
+                <td class="credit-libelle">Fournisseurs d’immobilisations</td>
+                <td class="col-montant"></td>
+                <td class="col-montant">2 160,00</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="2">Totaux</td>
+                <td class="col-montant">2 160,00</td>
+                <td class="col-montant">2 160,00</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <p>Trois choix découlent mécaniquement de la qualification en immobilisation : le compte de TVA est le 44562 et non le 44566, la dette relève du compte 404 et non du 401, et le bien fera l’objet d’un amortissement sur sa durée d’utilisation.</p>
+
+        <div class="encadre encadre-attention">
+          <p class="encadre-titre">La tolérance des 500 euros</p>
+          <p>L’administration fiscale admet la comptabilisation directe en charges des biens de faible valeur, dont le prix unitaire n’excède pas 500 € hors taxes. Il s’agit d’une tolérance et non d’un seuil comptable : un bien de 450 € destiné à servir durablement demeure, en droit comptable, une immobilisation.</p>
+        </div>
+
+        <h2 id="faq">Questions fréquentes</h2>
+
+        <div class="faq">
+          <div class="faq-item">
+            <h3 class="faq-question">Le plan comptable général est-il obligatoire ?</h3>
+            <div class="faq-reponse">
+              <p>Oui, pour toute entité soumise à l’obligation d’établir des comptes annuels selon les règles françaises. Trois systèmes de présentation coexistent — abrégé, de base et développé — dont l’application dépend de la taille de l’entreprise, mais la nomenclature des comptes demeure commune.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-question">Peut-on créer ses propres comptes ?</h3>
+            <div class="faq-reponse">
+              <p>Une entreprise peut subdiviser les comptes existants en ajoutant des chiffres, à condition que la subdivision reste rattachée au compte principal dont elle dépend. Elle ne peut en revanche ni supprimer un compte du plan ni en modifier le sens.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-question">Pourquoi le compte 108 porte-t-il le nom de compte de l’exploitant ?</h3>
+            <div class="faq-reponse">
+              <p>Ce compte n’existe que dans les entreprises individuelles, où le patrimoine de l’exploitant et celui de l’entreprise ne sont pas juridiquement distincts. Il enregistre les apports et les prélèvements personnels. Dans une société, ces mouvements transitent par le compte 455 « Associés — comptes courants ».</p>
+            </div>
+          </div>
+        </div>
+
+        <h2 id="articles-lies">Articles liés</h2>
+
+        <ul class="liste-compacte">
+          <li><a href="/comprendre-la-comptabilite/principes-comptables.html">Les principes comptables</a></li>
+          <li><a href="/comprendre-la-comptabilite/ecritures-comptables.html">Les écritures comptables</a></li>
+          <li><a href="/comprendre-la-comptabilite/bilan.html">Le bilan</a></li>
+          <li><a href="/comprendre-la-comptabilite/compte-de-resultat.html">Le compte de résultat</a></li>
+          <li><a href="/comptabilite/">Les comptes du plan comptable général</a></li>
+          <li><a href="/comprendre-la-comptabilite/immobilisations.html">Les immobilisations</a></li>
+        </ul>
+
+        <p class="date-revision">Article publié le 5 février 2026, mis à jour le 8 juillet 2026. Références : règlement ANC n° 2014-03 modifié.</p>
+
+      </div>
+
+    </main>
+
+    <aside class="colonne-laterale">
+
+      <div class="bloc-lateral">
+        <h2 class="bloc-lateral-titre">Les sept classes</h2>
+        <ul>
+          <li><span class="mono">1</span> — Capitaux</li>
+          <li><span class="mono">2</span> — Immobilisations</li>
+          <li><span class="mono">3</span> — Stocks et en-cours</li>
+          <li><span class="mono">4</span> — Tiers</li>
+          <li><span class="mono">5</span> — Comptes financiers</li>
+          <li><span class="mono">6</span> — Charges</li>
+          <li><span class="mono">7</span> — Produits</li>
+        </ul>
+      </div>
+
+      <div class="pub pub-laterale">
+        <p class="pub-etiquette">Publicité</p>
+        <div class="pub-emplacement"></div>
+      </div>
+
+      <div class="bloc-lateral">
+        <h2 class="bloc-lateral-titre">Symétries 6 et 7</h2>
+        <table class="tableau">
+          <thead>
+            <tr><th>Charge</th><th>Produit</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="mono">60</td><td class="mono">70</td></tr>
+            <tr><td class="mono">66</td><td class="mono">76</td></tr>
+            <tr><td class="mono">67</td><td class="mono">77</td></tr>
+            <tr><td class="mono">68</td><td class="mono">78</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="bloc-lateral">
+        <h2 class="bloc-lateral-titre">Texte de référence</h2>
+        <p>Règlement n° 2014-03 de l’Autorité des normes comptables relatif au plan comptable général, modifié.</p>
+      </div>
+
+    </aside>
+
+  </div>
+</div>
+
+<footer class="pied">
+  <div class="conteneur">
+    <div class="pied-grille">
+
+      <div>
+        <h2>Essence Compta</h2>
+        <p>Documentation consacrée à la comptabilité générale, à la gestion financière et à la fiscalité des entreprises.</p>
+        <p>Les fiches s’appuient sur le plan comptable général et sur les textes fiscaux en vigueur à leur date de rédaction.</p>
+      </div>
+
+      <div>
+        <h2>Rubriques</h2>
+        <ul>
+          <li><a href="/gestion-financiere/">Gestion financière</a></li>
+          <li><a href="/comprendre-la-comptabilite/">Comprendre la comptabilité</a></li>
+          <li><a href="/comptabilite/">Comptabilité</a></li>
+          <li><a href="/outils/">Outils</a></li>
+          <li><a href="/glossaire/">Glossaire</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Consultés fréquemment</h2>
+        <ul>
+          <li><a href="/outils/calculateur-tva.html">Calculateur de TVA</a></li>
+          <li><a href="/comptabilite/401-fournisseurs.html">Compte 401 — Fournisseurs</a></li>
+          <li><a href="/comptabilite/411-clients.html">Compte 411 — Clients</a></li>
+          <li><a href="/gestion-financiere/besoin-en-fonds-de-roulement.html">Besoin en fonds de roulement</a></li>
+          <li><a href="/comprendre-la-comptabilite/plan-comptable-general.html">Plan comptable général</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Le site</h2>
+        <ul>
+          <li><a href="/a-propos.html">La démarche éditoriale</a></li>
+          <li><a href="/mentions-legales.html">Mentions légales</a></li>
+          <li><a href="/politique-de-confidentialite.html">Politique de confidentialité</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/sitemap.xml">Plan du site</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="pied-bas">
+      <span>© 2026 Essence Compta. Tous droits réservés.</span>
+      <ul>
+        <li><a href="/mentions-legales.html">Mentions légales</a></li>
+        <li><a href="/politique-de-confidentialite.html">Confidentialité</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/app.js"></script>
+</body>
+</html>

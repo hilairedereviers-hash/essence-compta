@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculateur de TVA — conversion HT vers TTC et TTC vers HT | Essence Compta</title>
+<meta name="description" content="Calculez la TVA aux taux de 20 %, 10 %, 5,5 % et 2,1 %, dans les deux sens. Méthode de calcul, coefficients de conversion et exemple chiffré avec écriture comptable.">
+<link rel="canonical" href="https://essence-compta.fr/outils/calculateur-tva.html">
+<meta name="theme-color" content="#217346">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Essence Compta">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Calculateur de TVA — conversion HT vers TTC et TTC vers HT | Essence Compta">
+<meta property="og:description" content="Calculez la TVA aux taux de 20 %, 10 %, 5,5 % et 2,1 %, dans les deux sens. Méthode de calcul, coefficients de conversion et exemple chiffré avec écriture comptable.">
+<meta property="og:url" content="https://essence-compta.fr/outils/calculateur-tva.html">
+<meta name="twitter:card" content="summary">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/images/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Calculateur de TVA \u2014 conversion HT vers TTC et TTC vers HT",
+      "description": "Calcul de la taxe sur la valeur ajoutee aux quatre taux applicables en France metropolitaine, dans les deux sens.",
+      "inLanguage": "fr-FR",
+      "datePublished": "2026-04-08",
+      "dateModified": "2026-07-20",
+      "author": { "@type": "Organization", "name": "Essence Compta" },
+      "publisher": { "@type": "Organization", "name": "Essence Compta" },
+      "mainEntityOfPage": "https://essence-compta.fr/outils/calculateur-tva.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://essence-compta.fr/" },
+        { "@type": "ListItem", "position": 2, "name": "Outils", "item": "https://essence-compta.fr/outils/" },
+        { "@type": "ListItem", "position": 3, "name": "Calculateur de TVA" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Comment retrouver le montant hors taxes \u00e0 partir du TTC ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le montant hors taxes s'obtient en divisant le montant toutes taxes comprises par un plus le taux exprim\u00e9 en d\u00e9cimales. Au taux normal de 20 pour cent, il faut diviser par 1,20 et non retrancher 20 pour cent, ce qui conduirait \u00e0 un r\u00e9sultat erron\u00e9."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quels sont les taux de TVA applicables en France ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quatre taux coexistent en France m\u00e9tropolitaine : le taux normal de 20 pour cent, le taux interm\u00e9diaire de 10 pour cent, le taux r\u00e9duit de 5,5 pour cent et le taux particulier de 2,1 pour cent. Des taux sp\u00e9cifiques s'appliquent en Corse et dans les d\u00e9partements d'outre-mer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment arrondir la TVA sur une facture ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le montant de la taxe est arrondi \u00e0 l'unit\u00e9 la plus proche sur la d\u00e9claration. Sur la facture elle-m\u00eame, l'usage est de conserver deux d\u00e9cimales. Lorsque plusieurs taux coexistent, la taxe se calcule par taux et non sur le total."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="lien-evitement" href="#contenu">Aller au contenu principal</a>
+
+<div class="bandeau-service">
+  <div class="conteneur">
+    <span>Documentation comptable, fiscale et financière</span>
+    <span class="date-maj">Mise à jour du 24 juillet 2026</span>
+  </div>
+</div>
+
+<header class="entete">
+  <div class="conteneur">
+    <a class="logo" href="/">
+      <span class="logo-marque">Essence Compta</span>
+      <span class="logo-accroche">Comptabilité<br>et gestion d’entreprise</span>
+    </a>
+    <form class="recherche-entete" role="search" data-recherche action="/">
+      <label class="invisible" for="recherche-site">Rechercher sur le site</label>
+      <input type="search" id="recherche-site" name="q" placeholder="Rechercher un compte, une notion, un calcul">
+      <button type="submit">Rechercher</button>
+    </form>
+  </div>
+</header>
+
+<nav class="nav-principale" aria-label="Navigation principale">
+  <button class="bouton-menu" type="button" data-menu-bouton aria-controls="menu-principal">Rubriques</button>
+  <div class="conteneur">
+    <ul class="nav-liste" id="menu-principal" data-menu-liste>
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/gestion-financiere/">Gestion financière</a></li>
+      <li><a href="/comprendre-la-comptabilite/">Comprendre la comptabilité</a></li>
+      <li><a href="/comptabilite/">Comptabilité</a></li>
+      <li><a href="/outils/" aria-current="page">Outils</a></li>
+      <li><a href="/glossaire/">Glossaire</a></li>
+    </ul>
+  </div>
+</nav>
+
+<nav class="fil-ariane" aria-label="Fil d'Ariane">
+  <div class="conteneur">
+    <ol>
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/outils/">Outils</a></li>
+      <li aria-current="page">Calculateur de TVA</li>
+    </ol>
+  </div>
+</nav>
+
+<div class="page">
+  <div class="grille-principale">
+
+    <main class="colonne-principale" id="contenu">
+
+      <div class="article-entete">
+        <p class="surtitre">Outils · Taxe sur la valeur ajoutée</p>
+        <h1>Calculateur de TVA</h1>
+        <p class="chapeau">Conversion d’un montant hors taxes en montant toutes taxes comprises, et inversement, aux quatre taux applicables en France métropolitaine. Le détail du calcul est affiché sous le résultat.</p>
+        <p class="article-meta">
+          <span>Publié le 8 avril 2026</span>
+          <span>Mis à jour le 20 juillet 2026</span>
+        </p>
+      </div>
+
+      <div class="corps" data-corps>
+
+        <div class="calculateur" data-calculateur="tva">
+          <div class="calculateur-entete">
+            <p class="calculateur-titre">Calcul de la taxe sur la valeur ajoutée</p>
+          </div>
+          <div class="calculateur-corps">
+
+            <div class="champ">
+              <label for="tva-sens">Sens du calcul</label>
+              <select id="tva-sens" data-champ="sens">
+                <option value="ht">Hors taxes vers toutes taxes comprises</option>
+                <option value="ttc">Toutes taxes comprises vers hors taxes</option>
+              </select>
+            </div>
+
+            <div class="champ">
+              <label for="tva-montant">Montant
+                <span class="champ-aide">Saisir la valeur en euros</span>
+              </label>
+              <input type="number" id="tva-montant" data-champ="montant" step="0.01" min="0" inputmode="decimal" placeholder="0,00">
+            </div>
+
+            <div class="champ">
+              <label for="tva-taux">Taux applicable</label>
+              <select id="tva-taux" data-champ="taux">
+                <option value="20">20 % — taux normal</option>
+                <option value="10">10 % — taux intermédiaire</option>
+                <option value="5.5">5,5 % — taux réduit</option>
+                <option value="2.1">2,1 % — taux particulier</option>
+              </select>
+            </div>
+
+            <div class="calculateur-actions">
+              <button type="button" class="bouton bouton-secondaire" data-reinitialiser>Effacer</button>
+            </div>
+
+          </div>
+          <div class="resultat" data-resultat></div>
+        </div>
+
+        <div class="pub">
+          <p class="pub-etiquette">Publicité</p>
+          <div class="pub-emplacement"></div>
+        </div>
+
+        <h2 id="methode">Méthode de calcul</h2>
+
+        <p>La taxe sur la valeur ajoutée se calcule sur le prix hors taxes, qui constitue la base d’imposition. Le passage d’un montant à l’autre repose sur deux opérations symétriques.</p>
+
+        <div class="formule">
+          <strong>Du hors taxes vers le toutes taxes comprises</strong><br>
+          TTC = HT × (1 + t)<br><br>
+          <strong>Du toutes taxes comprises vers le hors taxes</strong><br>
+          HT = TTC ÷ (1 + t)
+          <p class="formule-legende">t désigne le taux exprimé en décimales : 0,20 pour le taux normal de 20 %.</p>
+        </div>
+
+        <div class="encadre encadre-attention">
+          <p class="encadre-titre">Erreur de calcul la plus fréquente</p>
+          <p>Retrancher 20 % d’un montant toutes taxes comprises ne restitue pas le montant hors taxes. Sur 120 € toutes taxes comprises, une réduction de 20 % donne 96 €, alors que le montant hors taxes est de 100 €. L’écart tient à ce que le taux s’applique à la base hors taxes, et non au total.</p>
+          <p>Le coefficient de conversion inverse est de 0,8333 au taux normal, et non de 0,80.</p>
+        </div>
+
+        <h2 id="taux">Taux applicables</h2>
+
+        <div class="tableau-defilant">
+          <table class="tableau">
+            <caption>Taux de TVA en France métropolitaine</caption>
+            <thead>
+              <tr>
+                <th>Taux</th>
+                <th>Coefficient TTC</th>
+                <th>Coefficient inverse</th>
+                <th>Principales opérations concernées</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="num">20 %</td>
+                <td class="num">1,200</td>
+                <td class="num">0,8333</td>
+                <td>Taux normal, applicable par défaut à toutes les opérations imposables</td>
+              </tr>
+              <tr>
+                <td class="num">10 %</td>
+                <td class="num">1,100</td>
+                <td class="num">0,9091</td>
+                <td>Restauration, transport de voyageurs, travaux de rénovation de logements achevés depuis plus de deux ans</td>
+              </tr>
+              <tr>
+                <td class="num">5,5 %</td>
+                <td class="num">1,055</td>
+                <td class="num">0,9479</td>
+                <td>Produits alimentaires, livres, abonnements électricité et gaz, travaux d’amélioration énergétique</td>
+              </tr>
+              <tr>
+                <td class="num">2,1 %</td>
+                <td class="num">1,021</td>
+                <td class="num">0,9794</td>
+                <td>Médicaments remboursables, publications de presse inscrites à la commission paritaire</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="source">Articles 278 à 281 nonies du Code général des impôts. Des taux spécifiques s’appliquent en Corse ainsi qu’en Guadeloupe, en Martinique et à La Réunion.</p>
+
+        <h2 id="exemple">Exemple chiffré</h2>
+
+        <p>Une entreprise établit une facture de prestation de services d’un montant de 1 250 € hors taxes, soumise au taux normal.</p>
+
+        <div class="tableau-defilant">
+          <table class="tableau">
+            <thead>
+              <tr>
+                <th>Étape</th>
+                <th>Calcul</th>
+                <th>Résultat</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Base hors taxes</td>
+                <td>—</td>
+                <td class="num">1 250,00 €</td>
+              </tr>
+              <tr>
+                <td>Taxe due</td>
+                <td>1 250,00 × 0,20</td>
+                <td class="num">250,00 €</td>
+              </tr>
+              <tr>
+                <td>Montant réclamé au client</td>
+                <td>1 250,00 + 250,00</td>
+                <td class="num">1 500,00 €</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="2">Total toutes taxes comprises</td>
+                <td class="num">1 500,00 €</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <p>L’écriture correspondante crédite le compte de produit du montant hors taxes et le compte de TVA collectée du montant de la taxe.</p>
+
+        <div class="ecriture">
+          <div class="ecriture-entete">
+            <span>Journal des ventes</span>
+            <span>Facture de prestation</span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th class="col-compte">Compte</th>
+                <th>Libellé</th>
+                <th class="col-montant">Débit</th>
+                <th class="col-montant">Crédit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-compte">411</td>
+                <td>Clients</td>
+                <td class="col-montant">1 500,00</td>
+                <td class="col-montant"></td>
+              </tr>
+              <tr>
+                <td class="col-compte">706</td>
+                <td class="credit-libelle">Prestations de services</td>
+                <td class="col-montant"></td>
+                <td class="col-montant">1 250,00</td>
+              </tr>
+              <tr>
+                <td class="col-compte">44571</td>
+                <td class="credit-libelle">TVA collectée</td>
+                <td class="col-montant"></td>
+                <td class="col-montant">250,00</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="2">Totaux</td>
+                <td class="col-montant">1 500,00</td>
+                <td class="col-montant">1 500,00</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <div class="pub">
+          <p class="pub-etiquette">Publicité</p>
+          <div class="pub-emplacement"></div>
+        </div>
+
+        <h2 id="limites">Limites de l’outil</h2>
+
+        <p>Le calculateur ne traite que la conversion arithmétique entre montants. Il ne préjuge ni du taux applicable à une opération donnée, ni de l’existence d’un droit à déduction, ni du régime territorial.</p>
+
+        <ul>
+          <li>Le taux applicable dépend de la nature exacte du bien ou du service, et non du secteur d’activité de l’entreprise. Une même entreprise peut appliquer plusieurs taux.</li>
+          <li>Certaines opérations sont exonérées : opérations d’assurance, prestations médicales, enseignement, locations de locaux nus à usage d’habitation.</li>
+          <li>Les livraisons intracommunautaires et les exportations relèvent de régimes propres, avec autoliquidation par le preneur ou exonération.</li>
+          <li>Le calculateur retient les taux de France métropolitaine. Les taux corses et ultramarins diffèrent.</li>
+        </ul>
+
+        <h2 id="faq">Questions fréquentes</h2>
+
+        <div class="faq">
+          <div class="faq-item">
+            <h3 class="faq-question">Comment retrouver le montant hors taxes à partir du TTC ?</h3>
+            <div class="faq-reponse">
+              <p>Le montant hors taxes s’obtient en divisant le montant toutes taxes comprises par un plus le taux exprimé en décimales. Au taux normal de 20 %, il faut diviser par 1,20. Retrancher 20 % conduirait à un résultat erroné, inférieur d’environ 4 % au montant réel.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-question">Quels sont les taux de TVA applicables en France ?</h3>
+            <div class="faq-reponse">
+              <p>Quatre taux coexistent en France métropolitaine : le taux normal de 20 %, le taux intermédiaire de 10 %, le taux réduit de 5,5 % et le taux particulier de 2,1 %. Des taux spécifiques s’appliquent en Corse ainsi que dans les départements d’outre-mer où la taxe est applicable.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-question">Comment arrondir la TVA sur une facture ?</h3>
+            <div class="faq-reponse">
+              <p>Le montant de la taxe est arrondi à l’unité la plus proche sur la déclaration. Sur la facture, l’usage est de conserver deux décimales. Lorsque plusieurs taux coexistent sur un même document, la taxe se calcule taux par taux, puis les montants sont additionnés : le calcul sur le total global produit des écarts d’arrondi.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-question">Une entreprise en franchise en base facture-t-elle la TVA ?</h3>
+            <div class="faq-reponse">
+              <p>Non. L’entreprise placée sous le régime de la franchise en base ne facture pas la taxe et ne peut pas déduire celle qu’elle supporte sur ses achats. Ses factures doivent porter la mention prévue par l’article 293 B du Code général des impôts.</p>
+            </div>
+          </div>
+        </div>
+
+        <h2 id="articles-lies">Articles liés</h2>
+
+        <ul class="liste-compacte">
+          <li><a href="/outils/calculateur-ht-ttc.html">Convertisseur HT vers TTC</a></li>
+          <li><a href="/outils/calculateur-ttc-ht.html">Convertisseur TTC vers HT</a></li>
+          <li><a href="/comptabilite/44571-tva-collectee.html">Compte 44571 — TVA collectée</a></li>
+          <li><a href="/comptabilite/44566-tva-deductible-sur-autres-biens-et-services.html">Compte 44566 — TVA déductible</a></li>
+          <li><a href="/glossaire/exigibilite.html">L’exigibilité de la TVA</a></li>
+          <li><a href="/outils/calculateur-marge-commerciale.html">Calculateur de marge commerciale</a></li>
+        </ul>
+
+        <p class="date-revision">Outil publié le 8 avril 2026, mis à jour le 20 juillet 2026. Les taux mentionnés sont ceux en vigueur à cette date pour la France métropolitaine.</p>
+
+      </div>
+
+    </main>
+
+    <aside class="colonne-laterale">
+
+      <div class="bloc-lateral">
+        <h2 class="bloc-lateral-titre">Coefficients utiles</h2>
+        <table class="tableau">
+          <thead>
+            <tr><th>Taux</th><th>× TTC</th><th>÷ HT</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="num">20 %</td><td class="num">1,200</td><td class="num">0,8333</td></tr>
+            <tr><td class="num">10 %</td><td class="num">1,100</td><td class="num">0,9091</td></tr>
+            <tr><td class="num">5,5 %</td><td class="num">1,055</td><td class="num">0,9479</td></tr>
+            <tr><td class="num">2,1 %</td><td class="num">1,021</td><td class="num">0,9794</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="pub pub-laterale">
+        <p class="pub-etiquette">Publicité</p>
+        <div class="pub-emplacement"></div>
+      </div>
+
+      <div class="bloc-lateral">
+        <h2 class="bloc-lateral-titre">Autres calculateurs</h2>
+        <ul>
+          <li><a href="/outils/calculateur-marge-commerciale.html">Marge commerciale</a></li>
+          <li><a href="/outils/calculateur-seuil-de-rentabilite.html">Seuil de rentabilité</a></li>
+          <li><a href="/outils/calculateur-bfr.html">Besoin en fonds de roulement</a></li>
+          <li><a href="/outils/calculateur-emprunt.html">Mensualité d’emprunt</a></li>
+        </ul>
+      </div>
+
+      <div class="bloc-lateral">
+        <h2 class="bloc-lateral-titre">Confidentialité</h2>
+        <p>Le calcul est exécuté dans le navigateur. Les montants saisis ne sont ni transmis ni enregistrés.</p>
+      </div>
+
+    </aside>
+
+  </div>
+</div>
+
+<footer class="pied">
+  <div class="conteneur">
+    <div class="pied-grille">
+
+      <div>
+        <h2>Essence Compta</h2>
+        <p>Documentation consacrée à la comptabilité générale, à la gestion financière et à la fiscalité des entreprises.</p>
+        <p>Les fiches s’appuient sur le plan comptable général et sur les textes fiscaux en vigueur à leur date de rédaction.</p>
+      </div>
+
+      <div>
+        <h2>Rubriques</h2>
+        <ul>
+          <li><a href="/gestion-financiere/">Gestion financière</a></li>
+          <li><a href="/comprendre-la-comptabilite/">Comprendre la comptabilité</a></li>
+          <li><a href="/comptabilite/">Comptabilité</a></li>
+          <li><a href="/outils/">Outils</a></li>
+          <li><a href="/glossaire/">Glossaire</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Consultés fréquemment</h2>
+        <ul>
+          <li><a href="/outils/calculateur-tva.html">Calculateur de TVA</a></li>
+          <li><a href="/comptabilite/401-fournisseurs.html">Compte 401 — Fournisseurs</a></li>
+          <li><a href="/comptabilite/411-clients.html">Compte 411 — Clients</a></li>
+          <li><a href="/gestion-financiere/besoin-en-fonds-de-roulement.html">Besoin en fonds de roulement</a></li>
+          <li><a href="/comprendre-la-comptabilite/plan-comptable-general.html">Plan comptable général</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Le site</h2>
+        <ul>
+          <li><a href="/a-propos.html">La démarche éditoriale</a></li>
+          <li><a href="/mentions-legales.html">Mentions légales</a></li>
+          <li><a href="/politique-de-confidentialite.html">Politique de confidentialité</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/sitemap.xml">Plan du site</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="pied-bas">
+      <span>© 2026 Essence Compta. Tous droits réservés.</span>
+      <ul>
+        <li><a href="/mentions-legales.html">Mentions légales</a></li>
+        <li><a href="/politique-de-confidentialite.html">Confidentialité</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1642 @@
+/* ==========================================================================
+   Essence Compta — feuille de style principale
+   Dernière révision : juillet 2026
+   Organisation :
+     1.  Variables
+     2.  Réinitialisation et base
+     3.  Typographie
+     4.  Structure et grilles
+     5.  En-tête et navigation
+     6.  Fil d'Ariane
+     7.  Contenu éditorial
+     8.  Tableaux
+     9.  Encadrés et blocs signalétiques
+     10. Écritures comptables
+     11. Calculateurs
+     12. Listes d'articles et index
+     13. Glossaire
+     14. FAQ
+     15. Emplacements publicitaires
+     16. Colonne latérale
+     17. Pied de page
+     18. Utilitaires
+     19. Responsive
+     20. Impression
+   ========================================================================== */
+
+
+/* 1. VARIABLES
+   ========================================================================== */
+
+:root {
+  /* Couleurs de marque */
+  --vert:            #217346;
+  --vert-fonce:      #1B5E3C;
+  --vert-clair:      #2F7D57;
+  --vert-pale:       #E8F0EB;
+  --vert-tres-pale:  #F2F7F4;
+
+  /* Neutres */
+  --blanc:           #FFFFFF;
+  --gris-fond:       #F5F6F5;
+  --gris-bordure:    #D8DAD8;
+  --gris-bordure-f:  #C2C5C2;
+  --texte:           #333333;
+  --texte-secondaire:#666666;
+  --texte-tertiaire: #7A7D7A;
+
+  /* Couleurs fonctionnelles, usage parcimonieux */
+  --rouge:           #A32020;
+  --rouge-pale:      #FBF0F0;
+  --ambre:           #8A6100;
+  --ambre-pale:      #FDF8EC;
+  --bleu-lien:       #1A5C8A;
+
+  /* Typographie */
+  --serif:  Georgia, "Times New Roman", Times, serif;
+  --sans:   Aptos, "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, Helvetica, sans-serif;
+  --mono:   Consolas, "Courier New", Courier, monospace;
+
+  /* Mesures */
+  --largeur-max:     1180px;
+  --largeur-texte:   700px;
+  --gouttiere:       28px;
+}
+
+
+/* 2. RÉINITIALISATION ET BASE
+   ========================================================================== */
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html {
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--gris-fond);
+  color: var(--texte);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.62;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border: 0;
+}
+
+a {
+  color: var(--bleu-lien);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+a:hover  { color: var(--vert-fonce); }
+a:focus-visible {
+  outline: 2px solid var(--vert);
+  outline-offset: 2px;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--gris-bordure);
+  margin: 26px 0;
+}
+
+::selection {
+  background: var(--vert-pale);
+  color: var(--texte);
+}
+
+
+/* 3. TYPOGRAPHIE
+   ========================================================================== */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--serif);
+  color: #1F1F1F;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0 0 12px;
+}
+
+h1 {
+  font-size: 31px;
+  line-height: 1.2;
+  letter-spacing: -0.2px;
+  margin-bottom: 14px;
+}
+
+h2 {
+  font-size: 23px;
+  margin-top: 34px;
+  padding-bottom: 7px;
+  border-bottom: 2px solid var(--vert);
+}
+
+h3 {
+  font-size: 18.5px;
+  margin-top: 26px;
+  color: var(--vert-fonce);
+}
+
+h4 {
+  font-family: var(--sans);
+  font-size: 15.5px;
+  font-weight: 600;
+  margin-top: 20px;
+  color: #1F1F1F;
+}
+
+p { margin: 0 0 15px; }
+
+ul, ol {
+  margin: 0 0 15px;
+  padding-left: 22px;
+}
+
+li { margin-bottom: 7px; }
+
+li > ul,
+li > ol { margin-top: 7px; }
+
+strong { font-weight: 600; }
+
+abbr[title] {
+  text-decoration: underline dotted;
+  cursor: help;
+}
+
+code {
+  font-family: var(--mono);
+  font-size: 0.92em;
+  background: var(--gris-fond);
+  border: 1px solid var(--gris-bordure);
+  padding: 1px 4px;
+}
+
+blockquote {
+  margin: 18px 0;
+  padding: 4px 0 4px 18px;
+  border-left: 3px solid var(--gris-bordure-f);
+  color: var(--texte-secondaire);
+  font-family: var(--serif);
+  font-size: 16.5px;
+}
+
+blockquote p:last-child { margin-bottom: 0; }
+
+sup { font-size: 0.75em; line-height: 0; }
+
+
+/* 4. STRUCTURE ET GRILLES
+   ========================================================================== */
+
+.conteneur {
+  max-width: var(--largeur-max);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.page {
+  background: var(--blanc);
+  border-left: 1px solid var(--gris-bordure);
+  border-right: 1px solid var(--gris-bordure);
+  max-width: var(--largeur-max);
+  margin: 0 auto;
+}
+
+.grille-principale {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 0;
+  align-items: start;
+}
+
+.colonne-principale {
+  padding: 26px 30px 40px;
+  min-width: 0;
+}
+
+.colonne-laterale {
+  padding: 26px 22px 40px;
+  border-left: 1px solid var(--gris-bordure);
+  background: #FCFCFC;
+  font-size: 14.5px;
+  position: sticky;
+  top: 0;
+}
+
+/* Grille à deux colonnes égales, pour les index de rubrique */
+.grille-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 var(--gouttiere);
+}
+
+.grille-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 var(--gouttiere);
+}
+
+/* Séparateurs verticaux entre colonnes de grille */
+.grille-2 > * + *,
+.grille-3 > * + * {
+  border-left: 1px solid var(--gris-bordure);
+  padding-left: var(--gouttiere);
+}
+
+
+/* 5. EN-TÊTE ET NAVIGATION
+   ========================================================================== */
+
+.bandeau-service {
+  background: var(--vert-fonce);
+  color: #D6E4DB;
+  font-size: 12px;
+  letter-spacing: 0.3px;
+}
+
+.bandeau-service .conteneur {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  min-height: 28px;
+}
+
+.bandeau-service a {
+  color: #D6E4DB;
+  text-decoration: none;
+}
+
+.bandeau-service a:hover {
+  color: var(--blanc);
+  text-decoration: underline;
+}
+
+.bandeau-service .date-maj { color: #A9C3B5; }
+
+.entete {
+  background: var(--blanc);
+  border-bottom: 1px solid var(--gris-bordure);
+}
+
+.entete .conteneur {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+.logo {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.logo-marque {
+  font-family: var(--serif);
+  font-size: 25px;
+  font-weight: 700;
+  color: var(--vert);
+  letter-spacing: -0.3px;
+  line-height: 1;
+}
+
+.logo-accroche {
+  font-size: 12px;
+  color: var(--texte-secondaire);
+  border-left: 1px solid var(--gris-bordure-f);
+  padding-left: 9px;
+  line-height: 1.3;
+}
+
+/* Recherche d'en-tête */
+.recherche-entete {
+  display: flex;
+  border: 1px solid var(--gris-bordure-f);
+  background: var(--blanc);
+  max-width: 290px;
+  width: 100%;
+}
+
+.recherche-entete input {
+  border: 0;
+  padding: 6px 9px;
+  font-family: var(--sans);
+  font-size: 13.5px;
+  width: 100%;
+  min-width: 0;
+  background: transparent;
+  color: var(--texte);
+}
+
+.recherche-entete input:focus { outline: none; }
+
+.recherche-entete:focus-within { border-color: var(--vert); }
+
+.recherche-entete button {
+  border: 0;
+  border-left: 1px solid var(--gris-bordure);
+  background: var(--gris-fond);
+  color: var(--vert-fonce);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 0 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.recherche-entete button:hover { background: var(--vert-pale); }
+
+/* Barre de navigation principale */
+.nav-principale {
+  background: var(--vert);
+  border-bottom: 3px solid var(--vert-fonce);
+}
+
+.nav-principale .conteneur {
+  display: flex;
+  align-items: stretch;
+  padding: 0 20px;
+}
+
+.nav-liste {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.nav-liste li { margin: 0; }
+
+.nav-liste a {
+  display: block;
+  color: var(--blanc);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 11px 17px;
+  border-right: 1px solid rgba(255, 255, 255, 0.16);
+  white-space: nowrap;
+}
+
+.nav-liste li:first-child a { border-left: 1px solid rgba(255, 255, 255, 0.16); }
+
+.nav-liste a:hover {
+  background: var(--vert-fonce);
+  color: var(--blanc);
+}
+
+.nav-liste a[aria-current="page"],
+.nav-liste a.actif {
+  background: var(--blanc);
+  color: var(--vert-fonce);
+}
+
+/* Bouton de navigation mobile */
+.bouton-menu {
+  display: none;
+  background: var(--vert);
+  color: var(--blanc);
+  border: 0;
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 11px 16px;
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+}
+
+.bouton-menu::before {
+  content: "\2261";
+  font-size: 19px;
+  margin-right: 9px;
+  vertical-align: -2px;
+}
+
+
+/* 6. FIL D'ARIANE
+   ========================================================================== */
+
+.fil-ariane {
+  background: var(--gris-fond);
+  border-bottom: 1px solid var(--gris-bordure);
+  font-size: 12.5px;
+  color: var(--texte-secondaire);
+}
+
+.fil-ariane ol {
+  list-style: none;
+  margin: 0;
+  padding: 7px 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-width: var(--largeur-max);
+}
+
+.fil-ariane li { margin: 0; }
+
+.fil-ariane li + li::before {
+  content: "\203A";
+  margin-right: 6px;
+  color: var(--texte-tertiaire);
+}
+
+.fil-ariane a { color: var(--texte-secondaire); }
+
+.fil-ariane [aria-current="page"] { color: var(--texte); }
+
+
+/* 7. CONTENU ÉDITORIAL
+   ========================================================================== */
+
+.article-entete {
+  border-bottom: 1px solid var(--gris-bordure);
+  padding-bottom: 15px;
+  margin-bottom: 22px;
+}
+
+.surtitre {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+  color: var(--vert);
+  margin: 0 0 7px;
+}
+
+.article-meta {
+  font-size: 12.5px;
+  color: var(--texte-secondaire);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 14px;
+  margin-top: 10px;
+}
+
+.article-meta span { white-space: nowrap; }
+
+.chapeau {
+  font-family: var(--serif);
+  font-size: 17.5px;
+  line-height: 1.55;
+  color: #2A2A2A;
+  margin-bottom: 20px;
+}
+
+.corps {
+  max-width: var(--largeur-texte);
+}
+
+.corps-large { max-width: none; }
+
+/* Sommaire de page */
+.sommaire {
+  border: 1px solid var(--gris-bordure);
+  border-top: 3px solid var(--vert);
+  background: #FCFCFC;
+  padding: 14px 18px;
+  margin: 0 0 26px;
+  font-size: 14px;
+}
+
+.sommaire-titre {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  color: var(--texte-secondaire);
+  margin-bottom: 9px;
+}
+
+.sommaire ol {
+  margin: 0;
+  padding-left: 20px;
+  columns: 2;
+  column-gap: 26px;
+}
+
+.sommaire li {
+  margin-bottom: 4px;
+  break-inside: avoid;
+}
+
+
+/* 8. TABLEAUX
+   ========================================================================== */
+
+.tableau {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+  margin: 0 0 20px;
+  background: var(--blanc);
+}
+
+.tableau caption {
+  caption-side: top;
+  text-align: left;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--texte-secondaire);
+  padding-bottom: 7px;
+}
+
+.tableau th,
+.tableau td {
+  border: 1px solid var(--gris-bordure);
+  padding: 7px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.tableau thead th {
+  background: var(--vert-pale);
+  color: var(--vert-fonce);
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 13.5px;
+  border-color: var(--gris-bordure-f);
+  white-space: nowrap;
+}
+
+.tableau tbody tr:nth-child(even) { background: #FAFBFA; }
+
+.tableau tbody tr:hover { background: var(--vert-tres-pale); }
+
+.tableau tfoot td {
+  background: var(--gris-fond);
+  font-weight: 600;
+}
+
+.tableau .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tableau .compte {
+  font-family: var(--mono);
+  font-size: 13.5px;
+  white-space: nowrap;
+}
+
+.tableau-defilant {
+  overflow-x: auto;
+  margin-bottom: 20px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tableau-defilant .tableau { margin-bottom: 0; }
+
+
+/* 9. ENCADRÉS ET BLOCS SIGNALÉTIQUES
+   ========================================================================== */
+
+.encadre {
+  border: 1px solid var(--gris-bordure);
+  border-left: 3px solid var(--vert);
+  background: #FCFCFC;
+  padding: 14px 17px;
+  margin: 0 0 20px;
+  font-size: 15px;
+}
+
+.encadre-titre {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  color: var(--vert-fonce);
+  margin: 0 0 8px;
+}
+
+.encadre p:last-child,
+.encadre ul:last-child,
+.encadre ol:last-child { margin-bottom: 0; }
+
+.encadre-definition {
+  border-left-color: var(--vert);
+  background: var(--vert-tres-pale);
+}
+
+.encadre-attention {
+  border-left-color: var(--ambre);
+  background: var(--ambre-pale);
+}
+
+.encadre-attention .encadre-titre { color: var(--ambre); }
+
+.encadre-erreur {
+  border-left-color: var(--rouge);
+  background: var(--rouge-pale);
+}
+
+.encadre-erreur .encadre-titre { color: var(--rouge); }
+
+.encadre-texte {
+  border-left-color: var(--gris-bordure-f);
+  background: var(--gris-fond);
+}
+
+.encadre-texte .encadre-titre { color: var(--texte-secondaire); }
+
+/* Formule de calcul mise en exergue */
+.formule {
+  border: 1px solid var(--gris-bordure-f);
+  border-top: 3px solid var(--vert);
+  background: var(--blanc);
+  padding: 15px 18px;
+  margin: 0 0 20px;
+  font-family: var(--mono);
+  font-size: 15px;
+  line-height: 1.75;
+  color: #1F1F1F;
+  overflow-x: auto;
+}
+
+.formule strong {
+  font-family: var(--sans);
+  font-weight: 600;
+}
+
+.formule-legende {
+  font-family: var(--sans);
+  font-size: 12.5px;
+  color: var(--texte-secondaire);
+  margin-top: 9px;
+  padding-top: 9px;
+  border-top: 1px solid var(--gris-bordure);
+}
+
+/* Chiffre clé */
+.chiffre-cle {
+  display: block;
+  font-family: var(--serif);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--vert-fonce);
+  font-variant-numeric: tabular-nums;
+}
+
+
+/* 10. ÉCRITURES COMPTABLES
+   ========================================================================== */
+
+.ecriture {
+  border: 1px solid var(--gris-bordure-f);
+  margin: 0 0 20px;
+  background: var(--blanc);
+}
+
+.ecriture-entete {
+  background: var(--gris-fond);
+  border-bottom: 1px solid var(--gris-bordure-f);
+  padding: 8px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--texte-secondaire);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ecriture table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.ecriture th,
+.ecriture td {
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--gris-bordure);
+  text-align: left;
+}
+
+.ecriture thead th {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--texte-secondaire);
+  background: #FBFBFB;
+}
+
+.ecriture .col-compte {
+  font-family: var(--mono);
+  width: 90px;
+  white-space: nowrap;
+}
+
+.ecriture .col-montant {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  width: 110px;
+  white-space: nowrap;
+}
+
+.ecriture tbody tr:last-child td { border-bottom: 0; }
+
+.ecriture tfoot td {
+  border-top: 2px solid var(--gris-bordure-f);
+  background: var(--gris-fond);
+  font-weight: 600;
+}
+
+.ecriture .credit-libelle { padding-left: 22px; }
+
+
+/* 11. CALCULATEURS
+   ========================================================================== */
+
+.calculateur {
+  border: 1px solid var(--gris-bordure-f);
+  border-top: 3px solid var(--vert);
+  background: var(--blanc);
+  margin: 0 0 24px;
+}
+
+.calculateur-entete {
+  background: var(--gris-fond);
+  border-bottom: 1px solid var(--gris-bordure);
+  padding: 10px 16px;
+}
+
+.calculateur-titre {
+  font-family: var(--sans);
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--vert-fonce);
+  margin: 0;
+}
+
+.calculateur-corps { padding: 16px; }
+
+.champ {
+  margin-bottom: 14px;
+  display: grid;
+  grid-template-columns: 1fr 160px;
+  gap: 10px;
+  align-items: center;
+}
+
+.champ label {
+  font-size: 14.5px;
+  font-weight: 500;
+}
+
+.champ-aide {
+  display: block;
+  font-size: 12.5px;
+  color: var(--texte-secondaire);
+  font-weight: 400;
+  margin-top: 2px;
+}
+
+.champ input[type="number"],
+.champ input[type="text"],
+.champ select {
+  width: 100%;
+  border: 1px solid var(--gris-bordure-f);
+  background: var(--blanc);
+  padding: 7px 9px;
+  font-family: var(--sans);
+  font-size: 14.5px;
+  color: var(--texte);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.champ select { text-align: left; }
+
+.champ input:focus,
+.champ select:focus {
+  outline: none;
+  border-color: var(--vert);
+  box-shadow: 0 0 0 2px var(--vert-pale);
+}
+
+.champ input[aria-invalid="true"] { border-color: var(--rouge); }
+
+.calculateur-actions {
+  display: flex;
+  gap: 10px;
+  padding-top: 6px;
+  border-top: 1px solid var(--gris-bordure);
+  margin-top: 16px;
+  padding-top: 14px;
+}
+
+.bouton {
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 18px;
+  border: 1px solid var(--vert-fonce);
+  background: var(--vert);
+  color: var(--blanc);
+  cursor: pointer;
+}
+
+.bouton:hover { background: var(--vert-fonce); }
+
+.bouton:focus-visible {
+  outline: 2px solid var(--vert-fonce);
+  outline-offset: 2px;
+}
+
+.bouton-secondaire {
+  background: var(--blanc);
+  color: var(--vert-fonce);
+  border-color: var(--gris-bordure-f);
+}
+
+.bouton-secondaire:hover {
+  background: var(--gris-fond);
+  color: var(--vert-fonce);
+}
+
+/* Zone de résultat */
+.resultat {
+  border-top: 1px solid var(--gris-bordure);
+  background: var(--vert-tres-pale);
+  padding: 14px 16px;
+}
+
+.resultat-ligne {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 14px;
+  padding: 5px 0;
+  border-bottom: 1px dotted var(--gris-bordure-f);
+  font-size: 14.5px;
+}
+
+.resultat-ligne:last-child { border-bottom: 0; }
+
+.resultat-ligne .valeur {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.resultat-ligne.principal {
+  border-bottom: 0;
+  border-top: 2px solid var(--vert);
+  margin-top: 6px;
+  padding-top: 10px;
+}
+
+.resultat-ligne.principal .libelle {
+  font-weight: 600;
+  font-size: 15.5px;
+}
+
+.resultat-ligne.principal .valeur {
+  font-family: var(--serif);
+  font-size: 21px;
+  color: var(--vert-fonce);
+}
+
+.resultat-message {
+  font-size: 13.5px;
+  color: var(--texte-secondaire);
+  margin: 8px 0 0;
+}
+
+.resultat-message.erreur { color: var(--rouge); }
+
+
+/* 12. LISTES D'ARTICLES ET INDEX
+   ========================================================================== */
+
+.bloc {
+  margin-bottom: 32px;
+}
+
+.bloc-titre {
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 700;
+  color: #1F1F1F;
+  margin: 0 0 13px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--vert);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 14px;
+}
+
+.bloc-titre .lien-tout {
+  font-family: var(--sans);
+  font-size: 12.5px;
+  font-weight: 400;
+}
+
+/* Liste d'articles avec filet de séparation */
+.liste-articles {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.liste-articles li {
+  border-bottom: 1px solid var(--gris-bordure);
+  padding: 11px 0;
+  margin: 0;
+}
+
+.liste-articles li:first-child { padding-top: 0; }
+.liste-articles li:last-child  { border-bottom: 0; }
+
+.liste-articles .titre {
+  font-family: var(--serif);
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.3;
+  display: block;
+  margin-bottom: 3px;
+  color: #1F1F1F;
+  text-decoration: none;
+}
+
+.liste-articles .titre:hover {
+  color: var(--vert-fonce);
+  text-decoration: underline;
+}
+
+.liste-articles .resume {
+  font-size: 14px;
+  color: var(--texte-secondaire);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.liste-articles .meta {
+  font-size: 12px;
+  color: var(--texte-tertiaire);
+  margin-top: 4px;
+}
+
+/* Liste compacte, sans résumé */
+.liste-compacte {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+  font-size: 14.5px;
+  columns: 2;
+  column-gap: 30px;
+}
+
+.liste-compacte li {
+  padding: 5px 0 5px 13px;
+  border-bottom: 1px dotted var(--gris-bordure);
+  margin: 0;
+  position: relative;
+  break-inside: avoid;
+}
+
+.liste-compacte li::before {
+  content: "\203A";
+  position: absolute;
+  left: 0;
+  color: var(--vert);
+  font-weight: 700;
+}
+
+.liste-compacte a { text-decoration: none; }
+.liste-compacte a:hover { text-decoration: underline; }
+
+.liste-compacte-1col { columns: 1; }
+
+/* Liste numérotée d'index de comptes */
+.liste-comptes {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+  font-size: 14.5px;
+}
+
+.liste-comptes li {
+  display: flex;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px dotted var(--gris-bordure);
+  margin: 0;
+}
+
+.liste-comptes .numero {
+  font-family: var(--mono);
+  font-weight: 600;
+  color: var(--vert-fonce);
+  min-width: 62px;
+  flex-shrink: 0;
+}
+
+/* Encadré de rubrique en page d'accueil */
+.carte-rubrique {
+  border: 1px solid var(--gris-bordure);
+  border-top: 3px solid var(--vert);
+  padding: 14px 16px;
+  background: var(--blanc);
+  margin-bottom: 18px;
+}
+
+.carte-rubrique h3 {
+  margin-top: 0;
+  font-size: 17px;
+}
+
+.carte-rubrique p {
+  font-size: 14px;
+  color: var(--texte-secondaire);
+  margin-bottom: 10px;
+}
+
+
+/* 13. GLOSSAIRE
+   ========================================================================== */
+
+.alphabet {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  list-style: none;
+  margin: 0 0 22px;
+  padding: 12px;
+  border: 1px solid var(--gris-bordure);
+  background: var(--gris-fond);
+}
+
+.alphabet li { margin: 0; }
+
+.alphabet a,
+.alphabet span {
+  display: block;
+  min-width: 27px;
+  text-align: center;
+  padding: 4px 5px;
+  font-family: var(--sans);
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid var(--gris-bordure-f);
+  background: var(--blanc);
+  color: var(--vert-fonce);
+}
+
+.alphabet a:hover {
+  background: var(--vert);
+  color: var(--blanc);
+  border-color: var(--vert-fonce);
+}
+
+.alphabet span {
+  color: var(--texte-tertiaire);
+  background: var(--gris-fond);
+  border-color: var(--gris-bordure);
+}
+
+.groupe-lettre {
+  margin-bottom: 26px;
+}
+
+.groupe-lettre-titre {
+  font-family: var(--serif);
+  font-size: 24px;
+  color: var(--vert);
+  border-bottom: 2px solid var(--vert);
+  padding-bottom: 4px;
+  margin: 0 0 12px;
+}
+
+.liste-definitions {
+  margin: 0;
+}
+
+.liste-definitions dt {
+  font-weight: 600;
+  font-size: 15.5px;
+  margin-top: 13px;
+  padding-top: 13px;
+  border-top: 1px solid var(--gris-bordure);
+}
+
+.liste-definitions dt:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.liste-definitions dd {
+  margin: 4px 0 0;
+  font-size: 14.5px;
+  color: var(--texte-secondaire);
+}
+
+/* Champ de filtre du glossaire */
+.filtre-glossaire {
+  display: flex;
+  gap: 0;
+  border: 1px solid var(--gris-bordure-f);
+  margin-bottom: 18px;
+  background: var(--blanc);
+}
+
+.filtre-glossaire input {
+  flex: 1;
+  border: 0;
+  padding: 8px 11px;
+  font-family: var(--sans);
+  font-size: 14.5px;
+  min-width: 0;
+}
+
+.filtre-glossaire input:focus { outline: none; }
+.filtre-glossaire:focus-within { border-color: var(--vert); }
+
+.compteur-resultats {
+  font-size: 13px;
+  color: var(--texte-secondaire);
+  padding: 8px 12px;
+  border-left: 1px solid var(--gris-bordure);
+  background: var(--gris-fond);
+  white-space: nowrap;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+}
+
+
+/* 14. FAQ
+   ========================================================================== */
+
+.faq {
+  border-top: 1px solid var(--gris-bordure);
+  margin-top: 8px;
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--gris-bordure);
+}
+
+.faq-question {
+  font-family: var(--serif);
+  font-size: 16.5px;
+  font-weight: 700;
+  color: #1F1F1F;
+  margin: 0;
+  padding: 13px 0 6px;
+}
+
+.faq-reponse {
+  padding-bottom: 13px;
+  font-size: 15px;
+}
+
+.faq-reponse p:last-child { margin-bottom: 0; }
+
+
+/* 15. EMPLACEMENTS PUBLICITAIRES
+   ========================================================================== */
+
+.pub {
+  margin: 26px 0;
+  text-align: center;
+  clear: both;
+}
+
+.pub-etiquette {
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--texte-tertiaire);
+  text-align: left;
+  border-bottom: 1px solid var(--gris-bordure);
+  padding-bottom: 3px;
+  margin-bottom: 8px;
+}
+
+.pub-emplacement {
+  display: block;
+  min-height: 90px;
+  background: var(--gris-fond);
+  border: 1px dashed var(--gris-bordure-f);
+}
+
+.pub-laterale .pub-emplacement { min-height: 250px; }
+
+.pub ins { display: block; }
+
+
+/* 16. COLONNE LATÉRALE
+   ========================================================================== */
+
+.bloc-lateral {
+  margin-bottom: 26px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--gris-bordure);
+}
+
+.bloc-lateral:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.bloc-lateral-titre {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--vert-fonce);
+  margin: 0 0 11px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--vert);
+}
+
+.bloc-lateral ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.bloc-lateral li {
+  padding: 6px 0;
+  border-bottom: 1px dotted var(--gris-bordure);
+  margin: 0;
+  line-height: 1.45;
+}
+
+.bloc-lateral li:last-child { border-bottom: 0; }
+
+.bloc-lateral a { text-decoration: none; }
+.bloc-lateral a:hover { text-decoration: underline; }
+
+.bloc-lateral p {
+  font-size: 13.5px;
+  color: var(--texte-secondaire);
+}
+
+/* Liste ordonnée pour les articles populaires */
+.classement {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: rang;
+}
+
+.classement li {
+  counter-increment: rang;
+  display: flex;
+  gap: 10px;
+  padding: 7px 0;
+  border-bottom: 1px dotted var(--gris-bordure);
+  align-items: baseline;
+}
+
+.classement li:last-child { border-bottom: 0; }
+
+.classement li::before {
+  content: counter(rang);
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--vert);
+  min-width: 17px;
+  flex-shrink: 0;
+}
+
+
+/* 17. PIED DE PAGE
+   ========================================================================== */
+
+.pied {
+  background: var(--vert-fonce);
+  color: #C9DBD1;
+  font-size: 13.5px;
+  margin-top: 0;
+  border-top: 3px solid var(--vert);
+}
+
+.pied .conteneur {
+  padding-top: 30px;
+  padding-bottom: 22px;
+}
+
+.pied-grille {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.pied h2 {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--blanc);
+  margin: 0 0 11px;
+  padding: 0 0 7px;
+  border: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.pied ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pied li {
+  margin-bottom: 6px;
+  line-height: 1.45;
+}
+
+.pied a {
+  color: #C9DBD1;
+  text-decoration: none;
+}
+
+.pied a:hover {
+  color: var(--blanc);
+  text-decoration: underline;
+}
+
+.pied p {
+  margin-bottom: 10px;
+  line-height: 1.55;
+}
+
+.pied-bas {
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  margin-top: 24px;
+  padding-top: 15px;
+  font-size: 12.5px;
+  color: #A9C3B5;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pied-bas ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.pied-bas li { margin: 0; }
+
+
+/* 18. UTILITAIRES
+   ========================================================================== */
+
+.lien-evitement {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--vert-fonce);
+  color: var(--blanc);
+  padding: 10px 16px;
+  z-index: 100;
+  text-decoration: none;
+}
+
+.lien-evitement:focus {
+  left: 0;
+  color: var(--blanc);
+}
+
+.invisible {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.masque { display: none !important; }
+
+.note {
+  font-size: 13px;
+  color: var(--texte-secondaire);
+  font-style: italic;
+}
+
+.source {
+  font-size: 12.5px;
+  color: var(--texte-tertiaire);
+  margin-top: -12px;
+  margin-bottom: 20px;
+}
+
+.mono { font-family: var(--mono); }
+.num  { font-variant-numeric: tabular-nums; }
+
+.sans-marge-bas { margin-bottom: 0 !important; }
+
+.date-revision {
+  font-size: 12.5px;
+  color: var(--texte-secondaire);
+  border-top: 1px solid var(--gris-bordure);
+  padding-top: 12px;
+  margin-top: 30px;
+}
+
+
+/* 19. RESPONSIVE
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .grille-principale { grid-template-columns: minmax(0, 1fr) 260px; }
+  .colonne-principale { padding: 24px 24px 36px; }
+  .pied-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 860px) {
+  .grille-principale { grid-template-columns: minmax(0, 1fr); }
+
+  .colonne-laterale {
+    border-left: 0;
+    border-top: 1px solid var(--gris-bordure);
+    position: static;
+    padding: 24px;
+  }
+
+  .entete .conteneur {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .recherche-entete { max-width: none; }
+
+  /* Navigation repliable */
+  .bouton-menu { display: block; }
+
+  .nav-principale .conteneur { padding: 0; }
+
+  .nav-liste {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  .nav-liste.ouvert { display: flex; }
+
+  .nav-liste a {
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+    padding: 12px 20px;
+  }
+
+  .nav-liste li:first-child a { border-left: 0; }
+
+  .fil-ariane ol { padding: 7px 20px; }
+
+  .grille-2,
+  .grille-3 { grid-template-columns: minmax(0, 1fr); }
+
+  .grille-2 > * + *,
+  .grille-3 > * + * {
+    border-left: 0;
+    border-top: 1px solid var(--gris-bordure);
+    padding-left: 0;
+    padding-top: 22px;
+    margin-top: 22px;
+  }
+}
+
+@media (max-width: 620px) {
+  body { font-size: 15.5px; }
+
+  h1 { font-size: 25px; }
+  h2 { font-size: 20px; margin-top: 28px; }
+  h3 { font-size: 17px; }
+
+  .chapeau { font-size: 16.5px; }
+
+  .colonne-principale { padding: 20px 16px 32px; }
+  .colonne-laterale   { padding: 20px 16px 32px; }
+  .conteneur          { padding: 0 16px; }
+
+  .page {
+    border-left: 0;
+    border-right: 0;
+  }
+
+  .sommaire ol,
+  .liste-compacte { columns: 1; }
+
+  .champ {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+  }
+
+  .champ input[type="number"],
+  .champ input[type="text"],
+  .champ select { text-align: left; }
+
+  .logo-accroche { display: none; }
+
+  .pied-grille { grid-template-columns: minmax(0, 1fr); }
+
+  .resultat-ligne {
+    flex-direction: column;
+    gap: 1px;
+  }
+
+  .resultat-ligne.principal .valeur { font-size: 24px; }
+
+  .bandeau-service .conteneur { font-size: 11px; }
+  .bandeau-service .date-maj  { display: none; }
+
+  .calculateur-actions { flex-direction: column; }
+  .bouton { width: 100%; }
+}
+
+
+/* 20. IMPRESSION
+   ========================================================================== */
+
+@media print {
+  body {
+    background: var(--blanc);
+    font-size: 11.5pt;
+  }
+
+  .bandeau-service,
+  .nav-principale,
+  .recherche-entete,
+  .colonne-laterale,
+  .pub,
+  .bouton-menu,
+  .pied-grille { display: none; }
+
+  .page {
+    border: 0;
+    max-width: none;
+  }
+
+  .grille-principale { grid-template-columns: minmax(0, 1fr); }
+
+  .colonne-principale { padding: 0; }
+
+  a { text-decoration: none; color: var(--texte); }
+
+  .corps a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 9pt;
+    color: var(--texte-secondaire);
+  }
+
+  h2, h3 { break-after: avoid; }
+  .tableau, .ecriture, .encadre, .formule { break-inside: avoid; }
+}
+
+
+/* Préférence de mouvement réduit */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
